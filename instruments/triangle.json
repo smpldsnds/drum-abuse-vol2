@@ -1,6 +1,7 @@
 [
   {
     "machine_id": "elka-x-1000",
+    "pack_id": "vol2",
     "machine_name": "Elka X-1000",
     "release_year": 1978,
     "url_path": "elka-x-1000/1",

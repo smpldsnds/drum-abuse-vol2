@@ -1,5 +1,6 @@
 {
   "id": "korg-kpr-77",
+  "pack_id": "vol2",
   "name": "Korg KPR-77",
   "manufacturer": "Korg",
   "collection": "Korg",
@@ -37,9 +38,11 @@
       "url_path": "korg-kpr-77/1",
       "num_samples": 8,
       "instruments": [
+        "Clap",
         "Cymbal",
         "Hi-Hat Closed",
         "Kick",
+        "Snare",
         "Tom"
       ],
       "samples": [
@@ -53,14 +56,14 @@
         "KPRSNARE.WAV"
       ],
       "sample_instruments": [
-        "",
+        "Clap",
         "Hi-Hat Closed",
         "Cymbal",
         "Tom",
         "Kick",
         "Tom",
         "Hi-Hat Closed",
-        ""
+        "Snare"
       ]
     },
     {
@@ -356,9 +359,11 @@
       "url_path": "korg-kpr-77/3",
       "num_samples": 8,
       "instruments": [
+        "Clap",
         "Cymbal",
         "Hi-Hat Closed",
         "Kick",
+        "Snare",
         "Tom"
       ],
       "samples": [
@@ -372,14 +377,14 @@
         "KPRSNARE.aif"
       ],
       "sample_instruments": [
-        "",
+        "Clap",
         "Hi-Hat Closed",
         "Cymbal",
         "Tom",
         "Kick",
         "Tom",
         "Hi-Hat Closed",
-        ""
+        "Snare"
       ]
     },
     {

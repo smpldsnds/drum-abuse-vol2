@@ -1,6 +1,7 @@
 [
   {
     "machine_id": "elka-x-1000",
+    "pack_id": "vol2",
     "machine_name": "Elka X-1000",
     "release_year": 1978,
     "url_path": "elka-x-1000/1",
@@ -8,6 +9,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/1",
@@ -15,6 +17,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/2",
@@ -22,6 +25,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/4",
@@ -29,6 +33,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/4",
@@ -36,6 +41,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -43,6 +49,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -50,6 +57,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -57,6 +65,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -64,6 +73,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -71,6 +81,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Dry",
@@ -78,6 +89,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -85,6 +97,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -92,6 +105,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -99,6 +113,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Slammed",
@@ -106,6 +121,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Wet",
@@ -113,6 +129,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Wet",
@@ -120,13 +137,23 @@
   },
   {
     "machine_id": "roland-tr-808",
+    "pack_id": "vol2",
     "machine_name": "Roland TR-808",
     "release_year": 1980,
     "url_path": "roland-tr-808/14/Percs",
     "file": "Cabasa_808_PL.wav"
   },
   {
+    "machine_id": "roland-tr-808",
+    "pack_id": "vol2",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/2",
+    "file": "TR808CA0.WAV"
+  },
+  {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/4",

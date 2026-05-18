@@ -1,6 +1,7 @@
 [
   {
     "machine_id": "crb-rhythmboy-480",
+    "pack_id": "vol2",
     "machine_name": "CRB RhythmBoy-480",
     "release_year": 1978,
     "url_path": "crb-rhythmboy-480/1",
@@ -8,6 +9,7 @@
   },
   {
     "machine_id": "elka-x-1000",
+    "pack_id": "vol2",
     "machine_name": "Elka X-1000",
     "release_year": 1978,
     "url_path": "elka-x-1000/1",
@@ -15,6 +17,15 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/1",
+    "file": "CR78Tamborine.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
@@ -22,6 +33,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
@@ -29,6 +41,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
@@ -36,6 +49,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
@@ -43,6 +57,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/5",
@@ -50,6 +65,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/5",
@@ -57,6 +73,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/5",
@@ -64,6 +81,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/5",
@@ -71,6 +89,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
@@ -78,6 +97,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
@@ -85,6 +105,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
@@ -92,6 +113,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
@@ -99,6 +121,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
@@ -106,6 +129,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Dry",
@@ -113,6 +137,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Glitch & Distort",
@@ -120,6 +145,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Glitch & Distort",
@@ -127,6 +153,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Glitch & Distort",
@@ -134,6 +161,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Slammed",
@@ -141,6 +169,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Wet",
@@ -148,6 +177,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/6/Wet",
@@ -155,6 +185,263 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2S_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2S_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2S_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_C2S_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_T1A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_T1A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_T1A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_T1A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambLong_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2S_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2S_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2S_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_C2S_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_T1A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_T1A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_T1A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_T1A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_TambShort_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -162,6 +449,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -169,6 +457,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -176,6 +465,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -183,6 +473,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -190,6 +481,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -197,6 +489,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -204,6 +497,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/7",
@@ -211,6 +505,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/9/Vinyl_CR78",
@@ -218,6 +513,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/9/Vinyl_CR78",
@@ -225,6 +521,7 @@
   },
   {
     "machine_id": "roland-cr-78",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-78",
     "release_year": 1978,
     "url_path": "roland-cr-78/9/Vinyl_CR78",
@@ -232,6 +529,7 @@
   },
   {
     "machine_id": "korg-kr-mini",
+    "pack_id": "vol2",
     "machine_name": "Korg KR-Mini",
     "release_year": 1979,
     "url_path": "korg-kr-mini/1",
@@ -239,6 +537,7 @@
   },
   {
     "machine_id": "elka-drumstar-80",
+    "pack_id": "vol2",
     "machine_name": "Elka Drumstar-80",
     "release_year": 1980,
     "url_path": "elka-drumstar-80/1",
@@ -246,6 +545,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/1",
@@ -253,6 +553,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/2",
@@ -260,6 +561,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -267,6 +569,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -274,6 +577,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -281,6 +585,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -288,6 +593,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -295,6 +601,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Dry",
@@ -302,6 +609,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Glitch & Distort",
@@ -309,6 +617,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Glitch & Distort",
@@ -316,6 +625,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Glitch & Distort",
@@ -323,6 +633,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Slammed",
@@ -330,6 +641,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Wet",
@@ -337,6 +649,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Wet",
@@ -344,6 +657,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/4",
@@ -351,6 +665,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/4",
@@ -358,6 +673,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -365,6 +681,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -372,6 +689,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -379,6 +697,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -386,6 +705,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -393,6 +713,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Dry",
@@ -400,6 +721,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -407,6 +729,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -414,6 +737,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -421,6 +745,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Slammed",
@@ -428,6 +753,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Wet",
@@ -435,6 +761,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Wet",
@@ -442,6 +769,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/1",
@@ -449,6 +777,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -456,6 +785,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -463,6 +793,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -470,6 +801,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -477,6 +809,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -484,6 +817,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -491,6 +825,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -498,6 +833,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -505,6 +841,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -512,6 +849,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -519,6 +857,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -526,6 +865,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -533,6 +873,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -540,6 +881,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -547,6 +889,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -554,6 +897,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Dry",
@@ -561,6 +905,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Dry",
@@ -568,6 +913,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Dry",
@@ -575,6 +921,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -582,6 +929,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -589,6 +937,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -596,6 +945,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -603,6 +953,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -610,6 +961,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -617,6 +969,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -624,6 +977,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -631,6 +985,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -638,6 +993,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Slammed",
@@ -645,6 +1001,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Slammed",
@@ -652,6 +1009,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Slammed",
@@ -659,6 +1017,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -666,6 +1025,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -673,6 +1033,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -680,6 +1041,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -687,6 +1049,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -694,9 +1057,18 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
     "file": "DMX Tamb 3 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/4",
+    "file": "Tamborine.wav"
   }
 ]

@@ -1,5 +1,6 @@
 {
   "id": "roland-sh-09",
+  "pack_id": "vol2",
   "name": "Roland SH-09",
   "manufacturer": "Roland",
   "collection": "Roland",
@@ -17,7 +18,9 @@
     "collectible"
   ],
   "notes": "Vintage monophonic analog synth; collectible",
-  "instruments": [],
+  "instruments": [
+    "Kick"
+  ],
   "num_sets": 1,
   "num_samples": 43,
   "sample_sets": [
@@ -26,7 +29,9 @@
       "set": "1",
       "url_path": "roland-sh-09/1",
       "num_samples": 43,
-      "instruments": [],
+      "instruments": [
+        "Kick"
+      ],
       "samples": [
         "909bass1.wav",
         "909bass10.wav",
@@ -85,15 +90,15 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
         "",
         "",
         "",

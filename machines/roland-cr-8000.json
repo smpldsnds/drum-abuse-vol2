@@ -1,5 +1,6 @@
 {
   "id": "roland-cr-8000",
+  "pack_id": "vol2",
   "name": "Roland CR-8000",
   "manufacturer": "Roland",
   "collection": "Roland",
@@ -40,11 +41,16 @@
       "url_path": "roland-cr-8000/[Kit 1]",
       "num_samples": 13,
       "instruments": [
+        "Clap",
         "Clave",
         "Conga",
+        "Cowbell",
         "Cymbal",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
         "Kick",
-        "Rim"
+        "Rim",
+        "Snare"
       ],
       "samples": [
         "CR8000Clap.wav",
@@ -62,17 +68,17 @@
         "CR8000Tom_Lo.wav"
       ],
       "sample_instruments": [
-        "",
+        "Clap",
         "Clave",
         "Conga",
         "Conga",
-        "",
+        "Cowbell",
         "Cymbal",
-        "",
-        "",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
         "Kick",
         "Rim",
-        "",
+        "Snare",
         "",
         ""
       ]
@@ -83,9 +89,12 @@
       "url_path": "roland-cr-8000/[Kit 2]",
       "num_samples": 21,
       "instruments": [
+        "Clap",
+        "Cowbell",
         "Cymbal",
         "Hi-Hat Closed",
         "Rim",
+        "Snare",
         "Tom"
       ],
       "samples": [
@@ -114,25 +123,25 @@
       "sample_instruments": [
         "",
         "",
+        "Clap",
         "",
-        "",
-        "",
+        "Cowbell",
         "Cymbal",
         "",
         "",
         "",
         "",
-        "",
+        "Hi-Hat Closed",
         "Rim",
         "",
         "",
-        "",
+        "Clap",
         "",
         "Cymbal",
         "Tom",
         "Hi-Hat Closed",
         "Rim",
-        ""
+        "Snare"
       ]
     },
     {
@@ -141,7 +150,10 @@
       "url_path": "roland-cr-8000/[Kit 3]",
       "num_samples": 13,
       "instruments": [
+        "Clap",
+        "Cowbell",
         "Cymbal",
+        "Hi-Hat Closed",
         "Rim"
       ],
       "samples": [
@@ -162,15 +174,15 @@
       "sample_instruments": [
         "",
         "",
+        "Clap",
         "",
-        "",
-        "",
+        "Cowbell",
         "Cymbal",
         "",
         "",
         "",
         "",
-        "",
+        "Hi-Hat Closed",
         "Rim",
         ""
       ]
@@ -181,6 +193,7 @@
       "url_path": "roland-cr-8000/[Kit 4]",
       "num_samples": 53,
       "instruments": [
+        "Clap",
         "Cymbal",
         "Hi-Hat Closed",
         "Kick",
@@ -259,10 +272,10 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
+        "Clap",
+        "Clap",
+        "Clap",
+        "Clap",
         "",
         "",
         "",

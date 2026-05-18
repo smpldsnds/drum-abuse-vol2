@@ -1,6 +1,7 @@
 [
   {
     "id": "bontempi-hf222",
+    "pack_id": "vol2",
     "name": "Bontempi HF222",
     "manufacturer": "Bontempi",
     "collection": "Europe",
@@ -29,6 +30,7 @@
   },
   {
     "id": "crb-rhythmboy-480",
+    "pack_id": "vol2",
     "name": "CRB RhythmBoy-480",
     "manufacturer": "CRB",
     "collection": "Europe",
@@ -66,6 +68,7 @@
   },
   {
     "id": "eko-musicbox-12",
+    "pack_id": "vol2",
     "name": "EKO MusicBox-12",
     "manufacturer": "EKO",
     "collection": "Europe",
@@ -93,6 +96,7 @@
   },
   {
     "id": "electro-harmonix-spacedrum",
+    "pack_id": "vol2",
     "name": "Electro Harmonix Spacedrum",
     "manufacturer": "Electro Harmonix",
     "collection": "Usa_Uk",
@@ -118,6 +122,7 @@
   },
   {
     "id": "elka-x-1000",
+    "pack_id": "vol2",
     "name": "Elka X-1000",
     "manufacturer": "Elka",
     "collection": "Europe",
@@ -138,10 +143,12 @@
       "Cabasa",
       "Clap",
       "Conga",
+      "Crash",
       "Cymbal",
       "Hi-Hat Closed",
       "Hi-Hat Open",
       "Kick",
+      "Ride",
       "Rim",
       "Snare",
       "Tambourine",
@@ -155,6 +162,7 @@
   },
   {
     "id": "korg-ms-10",
+    "pack_id": "vol2",
     "name": "Korg MS-10",
     "manufacturer": "Korg",
     "collection": "Korg",
@@ -187,6 +195,7 @@
   },
   {
     "id": "multi-moog",
+    "pack_id": "vol2",
     "name": "Multi Moog",
     "manufacturer": "Moog",
     "collection": "Usa_Uk",
@@ -218,6 +227,7 @@
   },
   {
     "id": "pollard-syndrum-178",
+    "pack_id": "vol2",
     "name": "Pollard Syndrum-178",
     "manufacturer": "Pollard",
     "collection": "Usa_Uk",
@@ -247,6 +257,7 @@
   },
   {
     "id": "roland-cr-68",
+    "pack_id": "vol2",
     "name": "Roland CR-68",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -277,6 +288,7 @@
   },
   {
     "id": "roland-cr-78",
+    "pack_id": "vol2",
     "name": "Roland CR-78",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -295,6 +307,7 @@
     ],
     "instruments": [
       "Bongo",
+      "Clap",
       "Clave",
       "Conga",
       "Cowbell",
@@ -316,6 +329,7 @@
   },
   {
     "id": "star-instruments-synare-ps-1",
+    "pack_id": "vol2",
     "name": "Star-Instruments Synare PS-1",
     "manufacturer": "Star-Instruments",
     "collection": "Usa_Uk",
@@ -339,6 +353,7 @@
   },
   {
     "id": "star-instruments-synare-3",
+    "pack_id": "vol2",
     "name": "Star-Instruments Synare-3",
     "manufacturer": "Star-Instruments",
     "collection": "Usa_Uk",
@@ -363,6 +378,7 @@
   },
   {
     "id": "visco-space-drum",
+    "pack_id": "vol2",
     "name": "Visco - Space Drum",
     "manufacturer": "Visco",
     "collection": "Japan",
@@ -396,6 +412,7 @@
   },
   {
     "id": "gem-drum-15",
+    "pack_id": "vol2",
     "name": "Gem Drum-15",
     "manufacturer": "Gem",
     "collection": "Europe",
@@ -423,6 +440,7 @@
   },
   {
     "id": "hammond-autovari-64",
+    "pack_id": "vol2",
     "name": "Hammond AutoVari-64",
     "manufacturer": "Hammond",
     "collection": "Usa_Uk",
@@ -455,6 +473,7 @@
   },
   {
     "id": "korg-kr-55",
+    "pack_id": "vol2",
     "name": "Korg KR-55",
     "manufacturer": "Korg",
     "collection": "Korg",
@@ -489,6 +508,7 @@
   },
   {
     "id": "korg-kr-mini",
+    "pack_id": "vol2",
     "name": "Korg KR-Mini",
     "manufacturer": "Korg",
     "collection": "Korg",
@@ -525,6 +545,7 @@
   },
   {
     "id": "new-england-digital-synclavier",
+    "pack_id": "vol2",
     "name": "New England Digital Synclavier",
     "manufacturer": "New England Digital Corporation",
     "collection": "Usa_Uk",
@@ -554,6 +575,7 @@
   },
   {
     "id": "yamaha-cs-40m",
+    "pack_id": "vol2",
     "name": "Yamaha CS-40M",
     "manufacturer": "Yamaha",
     "collection": "Yamaha",
@@ -584,6 +606,7 @@
   },
   {
     "id": "casio-vl-1",
+    "pack_id": "vol2",
     "name": "Casio VL-1",
     "manufacturer": "Casio",
     "collection": "Japan",
@@ -611,6 +634,7 @@
   },
   {
     "id": "chaser-computer-drum-pr-80",
+    "pack_id": "vol2",
     "name": "Chaser Computer Drum PR-80",
     "manufacturer": "Chaser",
     "collection": "Japan",
@@ -639,6 +663,7 @@
   },
   {
     "id": "electro-harmonix-drm-15",
+    "pack_id": "vol2",
     "name": "Electro Harmonix DRM-15",
     "manufacturer": "Electro Harmonix",
     "collection": "Usa_Uk",
@@ -667,6 +692,7 @@
   },
   {
     "id": "elka-drumstar-80",
+    "pack_id": "vol2",
     "name": "Elka Drumstar-80",
     "manufacturer": "Elka",
     "collection": "Europe",
@@ -684,6 +710,9 @@
       "rare"
     ],
     "instruments": [
+      "Agogo",
+      "Bongo",
+      "Clap",
       "Clave",
       "Crash",
       "Guiro",
@@ -702,6 +731,7 @@
   },
   {
     "id": "hohner-rhythm-80k",
+    "pack_id": "vol2",
     "name": "Hohner Rhythm-80K",
     "manufacturer": "Hohner",
     "collection": "Europe",
@@ -731,6 +761,7 @@
   },
   {
     "id": "korg-trident",
+    "pack_id": "vol2",
     "name": "Korg Trident",
     "manufacturer": "Korg",
     "collection": "Korg",
@@ -754,6 +785,7 @@
   },
   {
     "id": "linn-lm-1",
+    "pack_id": "vol2",
     "name": "Linn LM-1",
     "manufacturer": "Linn Electronics",
     "collection": "Usa_Uk",
@@ -794,6 +826,7 @@
   },
   {
     "id": "monacor-rhythmical-choice",
+    "pack_id": "vol2",
     "name": "Monacor Rhythmical Choice",
     "manufacturer": "Monacor",
     "collection": "Japan",
@@ -822,6 +855,7 @@
   },
   {
     "id": "mti-auto-orchestra-ao-1",
+    "pack_id": "vol2",
     "name": "MTI Auto Orchestra AO-1",
     "manufacturer": "MTI",
     "collection": "Usa_Uk",
@@ -854,6 +888,7 @@
   },
   {
     "id": "mxr-185",
+    "pack_id": "vol2",
     "name": "MXR 185",
     "manufacturer": "MXR",
     "collection": "Usa_Uk",
@@ -889,6 +924,7 @@
   },
   {
     "id": "boss-dr-55",
+    "pack_id": "vol2",
     "name": "Boss DR-55",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -917,6 +953,7 @@
   },
   {
     "id": "roland-cr-80",
+    "pack_id": "vol2",
     "name": "Roland CR-80",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -949,6 +986,7 @@
   },
   {
     "id": "roland-dr-55",
+    "pack_id": "vol2",
     "name": "Roland DR-55",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -977,6 +1015,7 @@
   },
   {
     "id": "roland-sh-09",
+    "pack_id": "vol2",
     "name": "Roland SH-09",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -993,13 +1032,16 @@
       "vintage",
       "collectible"
     ],
-    "instruments": [],
+    "instruments": [
+      "Kick"
+    ],
     "num_sets": 1,
     "num_samples": 43,
     "total_bytes": 2364948
   },
   {
     "id": "roland-tr-55",
+    "pack_id": "vol2",
     "name": "Roland TR-55",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1034,6 +1076,7 @@
   },
   {
     "id": "roland-tr-808",
+    "pack_id": "vol2",
     "name": "Roland TR-808",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1056,6 +1099,7 @@
       "Clave",
       "Conga",
       "Cowbell",
+      "Crash",
       "Cymbal",
       "Hi-Hat Closed",
       "Hi-Hat Open",
@@ -1072,6 +1116,7 @@
   },
   {
     "id": "solton-programmer-24",
+    "pack_id": "vol2",
     "name": "Solton Programmer-24",
     "manufacturer": "Solton",
     "collection": "Europe",
@@ -1102,6 +1147,7 @@
   },
   {
     "id": "watford-electronics-rhythm-generator",
+    "pack_id": "vol2",
     "name": "Watford Electronics Rhythm-Generator",
     "manufacturer": "Watford Electronics",
     "collection": "Usa_Uk",
@@ -1132,6 +1178,7 @@
   },
   {
     "id": "casio-mt-18",
+    "pack_id": "vol2",
     "name": "Casio MT-18",
     "manufacturer": "Casio",
     "collection": "Japan",
@@ -1161,6 +1208,7 @@
   },
   {
     "id": "casio-pt-30",
+    "pack_id": "vol2",
     "name": "Casio PT-30",
     "manufacturer": "Casio",
     "collection": "Japan",
@@ -1191,6 +1239,7 @@
   },
   {
     "id": "emu-e-drum",
+    "pack_id": "vol2",
     "name": "EMU E-Drum",
     "manufacturer": "E-mu Systems",
     "collection": "Usa_Uk",
@@ -1223,6 +1272,7 @@
   },
   {
     "id": "electro-harmonix-drm-16",
+    "pack_id": "vol2",
     "name": "Electro Harmonix DRM-16",
     "manufacturer": "Electro Harmonix",
     "collection": "Usa_Uk",
@@ -1253,6 +1303,7 @@
   },
   {
     "id": "korg-kpr-77",
+    "pack_id": "vol2",
     "name": "Korg KPR-77",
     "manufacturer": "Korg",
     "collection": "Korg",
@@ -1286,6 +1337,7 @@
   },
   {
     "id": "korg-monopoly",
+    "pack_id": "vol2",
     "name": "Korg Monopoly",
     "manufacturer": "Korg",
     "collection": "Korg",
@@ -1309,6 +1361,7 @@
   },
   {
     "id": "oberheim-dmx",
+    "pack_id": "vol2",
     "name": "Oberheim DMX",
     "manufacturer": "Oberheim",
     "collection": "Usa_Uk",
@@ -1348,6 +1401,7 @@
   },
   {
     "id": "pearl-drum-x",
+    "pack_id": "vol2",
     "name": "Pearl Drum-X",
     "manufacturer": "Pearl",
     "collection": "Japan",
@@ -1380,6 +1434,7 @@
   },
   {
     "id": "roland-cr-1000",
+    "pack_id": "vol2",
     "name": "Roland CR-1000",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1416,6 +1471,7 @@
   },
   {
     "id": "roland-cr-8000",
+    "pack_id": "vol2",
     "name": "Roland CR-8000",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1452,6 +1508,7 @@
   },
   {
     "id": "roland-jupiter-8",
+    "pack_id": "vol2",
     "name": "Roland Jupiter-8",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1478,6 +1535,7 @@
   },
   {
     "id": "roland-pb-300-rhythm-plus",
+    "pack_id": "vol2",
     "name": "Roland PB-300 [Rhythm Plus]",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1510,6 +1568,7 @@
   },
   {
     "id": "roland-rhy-33",
+    "pack_id": "vol2",
     "name": "Roland RHY-33",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1537,6 +1596,7 @@
   },
   {
     "id": "roland-rhy-55",
+    "pack_id": "vol2",
     "name": "Roland RHY-55",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1567,6 +1627,7 @@
   },
   {
     "id": "roland-tr-606",
+    "pack_id": "vol2",
     "name": "Roland TR-606",
     "manufacturer": "Roland",
     "collection": "Roland",
@@ -1598,6 +1659,7 @@
   },
   {
     "id": "simmons-drum",
+    "pack_id": "vol2",
     "name": "Simmons Drum",
     "manufacturer": "Simmons",
     "collection": "Usa_Uk",
@@ -1624,6 +1686,7 @@
   },
   {
     "id": "simmons-sds-1",
+    "pack_id": "vol2",
     "name": "Simmons SDS-1",
     "manufacturer": "Simmons",
     "collection": "Usa_Uk",
@@ -1654,6 +1717,7 @@
   },
   {
     "id": "simmons-sds-5",
+    "pack_id": "vol2",
     "name": "Simmons SDS-5",
     "manufacturer": "Simmons",
     "collection": "Usa_Uk",
@@ -1683,6 +1747,7 @@
   },
   {
     "id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "name": "Yamaha MR-10",
     "manufacturer": "Yamaha",
     "collection": "Yamaha",
@@ -1714,6 +1779,7 @@
   },
   {
     "id": "yamaha-ps-55",
+    "pack_id": "vol2",
     "name": "Yamaha PS-55",
     "manufacturer": "Yamaha",
     "collection": "Yamaha",

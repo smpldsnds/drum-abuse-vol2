@@ -1,6 +1,15 @@
 [
   {
+    "machine_id": "elka-x-1000",
+    "pack_id": "vol2",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "Cymcrash.wav"
+  },
+  {
     "machine_id": "korg-ms-10",
+    "pack_id": "vol2",
     "machine_name": "Korg MS-10",
     "release_year": 1978,
     "url_path": "korg-ms-10/1",
@@ -8,6 +17,7 @@
   },
   {
     "machine_id": "korg-kr-mini",
+    "pack_id": "vol2",
     "machine_name": "Korg KR-Mini",
     "release_year": 1979,
     "url_path": "korg-kr-mini/1",
@@ -15,6 +25,7 @@
   },
   {
     "machine_id": "elka-drumstar-80",
+    "pack_id": "vol2",
     "machine_name": "Elka Drumstar-80",
     "release_year": 1980,
     "url_path": "elka-drumstar-80/1",
@@ -22,6 +33,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/1",
@@ -29,6 +41,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/2",
@@ -36,6 +49,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -43,6 +57,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -50,6 +65,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -57,6 +73,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -64,6 +81,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
@@ -71,6 +89,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Dry",
@@ -78,6 +97,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Glitch & Distort",
@@ -85,6 +105,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Glitch & Distort",
@@ -92,6 +113,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Glitch & Distort",
@@ -99,6 +121,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Slammed",
@@ -106,6 +129,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Wet",
@@ -113,6 +137,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/3/Wet",
@@ -120,6 +145,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -127,6 +153,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -134,6 +161,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -141,6 +169,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -148,6 +177,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
@@ -155,6 +185,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Dry",
@@ -162,6 +193,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -169,6 +201,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -176,6 +209,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Glitch & Distort",
@@ -183,6 +217,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Slammed",
@@ -190,6 +225,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Wet",
@@ -197,6 +233,7 @@
   },
   {
     "machine_id": "linn-lm-1",
+    "pack_id": "vol2",
     "machine_name": "Linn LM-1",
     "release_year": 1980,
     "url_path": "linn-lm-1/5/Wet",
@@ -204,6 +241,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/1",
@@ -211,6 +249,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/8bit Degraded [Mono]",
@@ -218,6 +257,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/8bit Degraded [Mono]",
@@ -225,6 +265,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/8bit Degraded [Mono]",
@@ -232,6 +273,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/8bit Degraded [Mono]",
@@ -239,6 +281,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/8bit Degraded [Mono]",
@@ -246,6 +289,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Dry",
@@ -253,6 +297,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Glitch & Distort",
@@ -260,6 +305,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Glitch & Distort",
@@ -267,6 +313,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Glitch & Distort",
@@ -274,6 +321,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Slammed",
@@ -281,6 +329,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Wet",
@@ -288,6 +337,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/2/Wet",
@@ -295,6 +345,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -302,6 +353,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -309,6 +361,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -316,6 +369,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -323,6 +377,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -330,6 +385,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -337,6 +393,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/4",
@@ -344,13 +401,23 @@
   },
   {
     "machine_id": "roland-cr-80",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-80",
     "release_year": 1980,
     "url_path": "roland-cr-80/1",
     "file": "Crash.wav"
   },
   {
+    "machine_id": "roland-tr-808",
+    "pack_id": "vol2",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/7",
+    "file": "crashcym.aif"
+  },
+  {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/1",
@@ -358,6 +425,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -365,6 +433,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -372,6 +441,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -379,6 +449,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -386,6 +457,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -393,6 +465,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -400,6 +473,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -407,6 +481,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -414,6 +489,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -421,6 +497,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
@@ -428,6 +505,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Dry",
@@ -435,6 +513,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Dry",
@@ -442,6 +521,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -449,6 +529,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -456,6 +537,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -463,6 +545,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -470,6 +553,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -477,6 +561,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Glitch & Distort",
@@ -484,6 +569,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Slammed",
@@ -491,6 +577,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Slammed",
@@ -498,6 +585,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -505,6 +593,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -512,6 +601,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -519,6 +609,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/2/Wet",
@@ -526,6 +617,7 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/3",
@@ -533,6 +625,15 @@
   },
   {
     "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/3",
+    "file": "DXCRASH.WAV"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "pack_id": "vol2",
     "machine_name": "Oberheim DMX",
     "release_year": 1981,
     "url_path": "oberheim-dmx/4",
@@ -540,6 +641,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
@@ -547,6 +649,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
@@ -554,6 +657,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
@@ -561,6 +665,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
@@ -568,6 +673,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
@@ -575,6 +681,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Dry",
@@ -582,6 +689,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Glitch & Distort",
@@ -589,6 +697,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Glitch & Distort",
@@ -596,6 +705,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Glitch & Distort",
@@ -603,6 +713,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Slammed",
@@ -610,6 +721,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Wet",
@@ -617,6 +729,7 @@
   },
   {
     "machine_id": "roland-cr-1000",
+    "pack_id": "vol2",
     "machine_name": "Roland CR-1000",
     "release_year": 1981,
     "url_path": "roland-cr-1000/2/Wet",
@@ -624,6 +737,7 @@
   },
   {
     "machine_id": "roland-tr-606",
+    "pack_id": "vol2",
     "machine_name": "Roland TR-606",
     "release_year": 1981,
     "url_path": "roland-tr-606/9",
@@ -631,6 +745,7 @@
   },
   {
     "machine_id": "roland-tr-606",
+    "pack_id": "vol2",
     "machine_name": "Roland TR-606",
     "release_year": 1981,
     "url_path": "roland-tr-606/9",
@@ -638,6 +753,7 @@
   },
   {
     "machine_id": "roland-tr-606",
+    "pack_id": "vol2",
     "machine_name": "Roland TR-606",
     "release_year": 1981,
     "url_path": "roland-tr-606/9",
@@ -645,6 +761,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
@@ -652,6 +769,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
@@ -659,6 +777,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
@@ -666,6 +785,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
@@ -673,6 +793,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
@@ -680,6 +801,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Dry",
@@ -687,6 +809,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Glitch & Distort",
@@ -694,6 +817,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Glitch & Distort",
@@ -701,6 +825,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Glitch & Distort",
@@ -708,6 +833,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Slammed",
@@ -715,6 +841,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Wet",
@@ -722,6 +849,7 @@
   },
   {
     "machine_id": "yamaha-mr-10",
+    "pack_id": "vol2",
     "machine_name": "Yamaha MR-10",
     "release_year": 1981,
     "url_path": "yamaha-mr-10/2/Wet",

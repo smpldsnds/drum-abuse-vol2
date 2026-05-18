@@ -1,0 +1,26 @@
+[
+  {
+    "machine_id": "elka-drumstar-80",
+    "pack_id": "vol2",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "HiAgogoThing.wav"
+  },
+  {
+    "machine_id": "elka-drumstar-80",
+    "pack_id": "vol2",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "LowAgogoThing.wav"
+  },
+  {
+    "machine_id": "elka-drumstar-80",
+    "pack_id": "vol2",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "MidAgogoThing.wav"
+  }
+]

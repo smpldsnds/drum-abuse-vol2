@@ -1,5 +1,6 @@
 {
   "id": "roland-cr-1000",
+  "pack_id": "vol2",
   "name": "Roland CR-1000",
   "manufacturer": "Roland",
   "collection": "Roland",
@@ -40,6 +41,8 @@
       "url_path": "roland-cr-1000/1",
       "num_samples": 15,
       "instruments": [
+        "Clap",
+        "Hi-Hat Closed",
         "Ride",
         "Snare",
         "Tom"
@@ -64,14 +67,14 @@
       "sample_instruments": [
         "",
         "",
+        "Clap",
         "",
         "",
         "",
         "",
         "",
         "",
-        "",
-        "",
+        "Hi-Hat Closed",
         "Ride",
         "Snare",
         "",

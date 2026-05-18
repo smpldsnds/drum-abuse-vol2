@@ -1,5 +1,6 @@
 {
   "id": "boss-dr-55",
+  "pack_id": "vol2",
   "name": "Boss DR-55",
   "manufacturer": "Roland",
   "collection": "Roland",
@@ -32,7 +33,9 @@
       "url_path": "boss-dr-55/1",
       "num_samples": 4,
       "instruments": [
-        "Kick"
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
       ],
       "samples": [
         "DR-55Hat.wav",
@@ -41,10 +44,10 @@
         "DR-55Snare.wav"
       ],
       "sample_instruments": [
-        "",
+        "Hi-Hat Closed",
         "Kick",
         "",
-        ""
+        "Snare"
       ]
     },
     {
@@ -70,7 +73,7 @@
         "Hi-Hat Closed",
         "Kick",
         "Rim",
-        "",
+        "Hi-Hat Closed",
         "Kick",
         "Rim",
         ""
@@ -171,6 +174,7 @@
       "url_path": "boss-dr-55/4",
       "num_samples": 4,
       "instruments": [
+        "Hi-Hat Closed",
         "Kick",
         "Rim"
       ],
@@ -181,7 +185,7 @@
         "DR55SNAR.wav"
       ],
       "sample_instruments": [
-        "",
+        "Hi-Hat Closed",
         "Kick",
         "Rim",
         ""

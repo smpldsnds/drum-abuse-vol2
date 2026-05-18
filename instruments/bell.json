@@ -1,6 +1,7 @@
 [
   {
     "machine_id": "korg-kr-mini",
+    "pack_id": "vol2",
     "machine_name": "Korg KR-Mini",
     "release_year": 1979,
     "url_path": "korg-kr-mini/1",
@@ -8,6 +9,7 @@
   },
   {
     "machine_id": "yamaha-cs-40m",
+    "pack_id": "vol2",
     "machine_name": "Yamaha CS-40M",
     "release_year": 1979,
     "url_path": "yamaha-cs-40m/1",
@@ -15,6 +17,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -22,6 +25,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -29,6 +33,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -36,6 +41,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -43,6 +49,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -50,6 +57,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -57,6 +65,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -64,6 +73,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -71,6 +81,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",
@@ -78,6 +89,7 @@
   },
   {
     "machine_id": "mxr-185",
+    "pack_id": "vol2",
     "machine_name": "MXR 185",
     "release_year": 1980,
     "url_path": "mxr-185/3",

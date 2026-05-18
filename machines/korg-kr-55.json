@@ -1,5 +1,6 @@
 {
   "id": "korg-kr-55",
+  "pack_id": "vol2",
   "name": "Korg KR-55",
   "manufacturer": "Korg",
   "collection": "Korg",
@@ -38,7 +39,9 @@
       "url_path": "korg-kr-55/1",
       "num_samples": 10,
       "instruments": [
+        "Cowbell",
         "Cymbal",
+        "Hi-Hat Closed",
         "Kick",
         "Rim"
       ],
@@ -58,10 +61,10 @@
         "",
         "",
         "",
-        "",
+        "Cowbell",
         "Cymbal",
         "Kick",
-        "",
+        "Hi-Hat Closed",
         "Rim",
         "",
         ""
@@ -331,7 +334,9 @@
       "url_path": "korg-kr-55/3",
       "num_samples": 10,
       "instruments": [
+        "Cowbell",
         "Cymbal",
+        "Hi-Hat Closed",
         "Kick",
         "Rim"
       ],
@@ -351,10 +356,10 @@
         "",
         "",
         "",
-        "",
+        "Cowbell",
         "Cymbal",
         "Kick",
-        "",
+        "Hi-Hat Closed",
         "Rim",
         "",
         ""
