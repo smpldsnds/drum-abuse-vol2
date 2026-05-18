@@ -1,0 +1,250 @@
+{
+  "id": "casio-vl-1",
+  "name": "Casio VL-1",
+  "manufacturer": "Casio",
+  "collection": "Japan",
+  "country": null,
+  "images": [
+    "Casio VL-1.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": false,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "highly_collectible"
+  ],
+  "notes": "Iconic early mini keyboard/calculator; vintage, highly collectible",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 7,
+  "num_samples": 60,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "casio-vl-1/1",
+      "num_samples": 4,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Snare"
+      ],
+      "samples": [
+        "Bass1.wav",
+        "HiHat1.wav",
+        "Snare1.wav",
+        "Snare2.wav"
+      ],
+      "sample_instruments": [
+        "",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "2",
+      "set": "2",
+      "url_path": "casio-vl-1/2",
+      "num_samples": 8,
+      "instruments": [],
+      "samples": [
+        "vl-1-01.aif",
+        "vl-1-02.aif",
+        "vl-1-03.aif",
+        "vl-1-04.aif",
+        "vl-1-05.aif",
+        "vl-1-06.aif",
+        "vl-1-07.aif",
+        "vl-1-08.aif"
+      ],
+      "sample_instruments": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "path": "3/8bit Degraded [Mono]",
+      "set": "3",
+      "url_path": "casio-vl-1/3/8bit Degraded [Mono]",
+      "num_samples": 20,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "VL1 Bassdrum [Bit 1].wav",
+        "VL1 Bassdrum [Bit 2].wav",
+        "VL1 Bassdrum [Bit 3].wav",
+        "VL1 Bassdrum [Bit 4].wav",
+        "VL1 Bassdrum [Bit 5].wav",
+        "VL1 Hi Hat [Bit 1].wav",
+        "VL1 Hi Hat [Bit 2].wav",
+        "VL1 Hi Hat [Bit 3].wav",
+        "VL1 Hi Hat [Bit 4].wav",
+        "VL1 Hi Hat [Bit 5].wav",
+        "VL1 Snare 1 [Bit 1].wav",
+        "VL1 Snare 1 [Bit 2].wav",
+        "VL1 Snare 1 [Bit 3].wav",
+        "VL1 Snare 1 [Bit 4].wav",
+        "VL1 Snare 1 [Bit 5].wav",
+        "VL1 Snare 2 [Bit 1].wav",
+        "VL1 Snare 2 [Bit 2].wav",
+        "VL1 Snare 2 [Bit 3].wav",
+        "VL1 Snare 2 [Bit 4].wav",
+        "VL1 Snare 2 [Bit 5].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Dry",
+      "set": "3",
+      "url_path": "casio-vl-1/3/Dry",
+      "num_samples": 4,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "VL1 Bassdrum.wav",
+        "VL1 Hi Hat.wav",
+        "VL1 Snare 1.wav",
+        "VL1 Snare 2.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Glitch & Distort",
+      "set": "3",
+      "url_path": "casio-vl-1/3/Glitch & Distort",
+      "num_samples": 12,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "VL1 Bassdrum [Dist 1].wav",
+        "VL1 Bassdrum [Dist 2].wav",
+        "VL1 Bassdrum [Dist 3].wav",
+        "VL1 Hi Hat [Dist 1].wav",
+        "VL1 Hi Hat [Dist 2].wav",
+        "VL1 Hi Hat [Dist 3].wav",
+        "VL1 Snare 1 [Dist 1].wav",
+        "VL1 Snare 1 [Dist 2].wav",
+        "VL1 Snare 1 [Dist 3].wav",
+        "VL1 Snare 2 [Dist 1].wav",
+        "VL1 Snare 2 [Dist 2].wav",
+        "VL1 Snare 2 [Dist 3].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Slammed",
+      "set": "3",
+      "url_path": "casio-vl-1/3/Slammed",
+      "num_samples": 4,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "VL1 Bassdrum [Slam].wav",
+        "VL1 Hi Hat [Slam].wav",
+        "VL1 Snare 1 [Slam].wav",
+        "VL1 Snare 2 [Slam].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Wet",
+      "set": "3",
+      "url_path": "casio-vl-1/3/Wet",
+      "num_samples": 8,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "VL1 Bassdrum [Close].wav",
+        "VL1 Bassdrum [Long].wav",
+        "VL1 Hi Hat [Close].wav",
+        "VL1 Hi Hat [Long].wav",
+        "VL1 Snare 1 [Close].wav",
+        "VL1 Snare 1 [Long].wav",
+        "VL1 Snare 2 [Close].wav",
+        "VL1 Snare 2 [Long].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 2547098
+}

@@ -1,0 +1,135 @@
+[
+  {
+    "machine_id": "elka-x-1000",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "Cabasa.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/1",
+    "file": "Cabasa.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/2",
+    "file": "cabasa.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_Cabasa_C2A.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_Cabasa_aOrig.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Cabasa [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Cabasa [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Cabasa [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Cabasa [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Cabasa [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Dry",
+    "file": "LM1 Cabasa.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Cabasa [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Cabasa [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Cabasa [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Slammed",
+    "file": "LM1 Cabasa [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Cabasa [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Cabasa [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Percs",
+    "file": "Cabasa_808_PL.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/4",
+    "file": "Cabasa.wav"
+  }
+]

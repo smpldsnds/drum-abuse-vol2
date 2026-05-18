@@ -1,0 +1,85 @@
+{
+  "id": "emu-e-drum",
+  "name": "EMU E-Drum",
+  "manufacturer": "E-mu Systems",
+  "collection": "Usa_Uk",
+  "country": null,
+  "images": [
+    "EMU E-Drum.jpg"
+  ],
+  "release_year": 1981,
+  "release_year_approx": true,
+  "discontinued_year": 1985,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "very_rare"
+  ],
+  "notes": "Early rare E-mu drum system; very rare, vintage",
+  "instruments": [
+    "Clap",
+    "Gong",
+    "Kick",
+    "Perc",
+    "Ride",
+    "Snare",
+    "Timbale",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 15,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "emu-e-drum/1",
+      "num_samples": 15,
+      "instruments": [
+        "Clap",
+        "Gong",
+        "Kick",
+        "Perc",
+        "Ride",
+        "Snare",
+        "Timbale",
+        "Tom"
+      ],
+      "samples": [
+        "Clap.wav",
+        "Elec Tom.wav",
+        "Gong.wav",
+        "Kick.wav",
+        "Kick2.wav",
+        "Kick3.wav",
+        "Kick4.wav",
+        "Metal.wav",
+        "Ride.wav",
+        "Snare.wav",
+        "Snare2.wav",
+        "Snare3.wav",
+        "Timpani.wav",
+        "Tom 1.wav",
+        "Tom 2.wav"
+      ],
+      "sample_instruments": [
+        "Clap",
+        "Tom",
+        "Gong",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Perc",
+        "Ride",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Timbale",
+        "Tom",
+        "Tom"
+      ]
+    }
+  ],
+  "total_bytes": 1940672
+}

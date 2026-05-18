@@ -1,0 +1,61 @@
+{
+  "id": "gem-drum-15",
+  "name": "Gem Drum-15",
+  "manufacturer": "Gem",
+  "collection": "Europe",
+  "country": "Italy",
+  "images": [
+    "Gem Drum-15.jpg"
+  ],
+  "release_year": 1979,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage Italian drum machine; rare",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 8,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "gem-drum-15/1",
+      "num_samples": 8,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "BD1.wav",
+        "BD2.wav",
+        "HH1.wav",
+        "HH2.wav",
+        "HH3.wav",
+        "HH4.wav",
+        "SD1.wav",
+        "SD2.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 283974
+}

@@ -1,0 +1,95 @@
+{
+  "id": "korg-kr-mini",
+  "name": "Korg KR-Mini",
+  "manufacturer": "Korg",
+  "collection": "Korg",
+  "country": null,
+  "images": [
+    "Korg KR-Mini.jpg"
+  ],
+  "release_year": 1979,
+  "release_year_approx": true,
+  "discontinued_year": 1983,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage miniature rhythm unit; rare",
+  "instruments": [
+    "Bell",
+    "Clap",
+    "Conga",
+    "Cowbell",
+    "Crash",
+    "Hi-Hat Closed",
+    "Kick",
+    "Ride",
+    "Rim",
+    "Snare",
+    "Tambourine",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 16,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "korg-kr-mini/1",
+      "num_samples": 16,
+      "instruments": [
+        "Bell",
+        "Clap",
+        "Conga",
+        "Cowbell",
+        "Crash",
+        "Hi-Hat Closed",
+        "Kick",
+        "Ride",
+        "Rim",
+        "Snare",
+        "Tambourine",
+        "Tom"
+      ],
+      "samples": [
+        "Bassdrum.wav",
+        "Bell.wav",
+        "Clap.wav",
+        "Conga High.wav",
+        "Conga Low.wav",
+        "Cowbell.wav",
+        "Crash.wav",
+        "Hihat Closed.wav",
+        "Hihat Opened.wav",
+        "Ride.wav",
+        "Snare.wav",
+        "Stick.wav",
+        "Tambourine.wav",
+        "Tom High.wav",
+        "Tom Low.wav",
+        "Tom Med.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Bell",
+        "Clap",
+        "Conga",
+        "Conga",
+        "Cowbell",
+        "Crash",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Ride",
+        "Snare",
+        "Rim",
+        "Tambourine",
+        "Tom",
+        "Tom",
+        "Tom"
+      ]
+    }
+  ],
+  "total_bytes": 827472
+}

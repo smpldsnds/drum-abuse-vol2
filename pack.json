@@ -1,0 +1,207 @@
+{
+  "id": "vol2",
+  "name": "Drum Abuse Vol.2: The 808 Era",
+  "subtitle": "The birth of electronic rhythm — pure analog synthesis",
+  "year_start": 1978,
+  "year_end": 1981,
+  "num_machines": 57,
+  "num_samples": 10839,
+  "total_bytes": 968528259,
+  "instruments": [
+    "Bell",
+    "Bongo",
+    "Cabasa",
+    "Clap",
+    "Clave",
+    "Click",
+    "Conga",
+    "Cowbell",
+    "Crash",
+    "Cymbal",
+    "FX",
+    "Gong",
+    "Guiro",
+    "Hi-Hat Closed",
+    "Hi-Hat Open",
+    "Kick",
+    "Perc",
+    "Ride",
+    "Rim",
+    "Shaker",
+    "Snare",
+    "Tambourine",
+    "Timbale",
+    "Tom",
+    "Triangle",
+    "Wood Block"
+  ],
+  "instrument_slugs": [
+    {
+      "slug": "bell",
+      "num_samples": 12
+    },
+    {
+      "slug": "bongo",
+      "num_samples": 82
+    },
+    {
+      "slug": "cabasa",
+      "num_samples": 19
+    },
+    {
+      "slug": "clap",
+      "num_samples": 234
+    },
+    {
+      "slug": "clave",
+      "num_samples": 227
+    },
+    {
+      "slug": "click",
+      "num_samples": 42
+    },
+    {
+      "slug": "conga",
+      "num_samples": 533
+    },
+    {
+      "slug": "cowbell",
+      "num_samples": 157
+    },
+    {
+      "slug": "crash",
+      "num_samples": 104
+    },
+    {
+      "slug": "cymbal",
+      "num_samples": 450
+    },
+    {
+      "slug": "fx",
+      "num_samples": 85
+    },
+    {
+      "slug": "gong",
+      "num_samples": 1
+    },
+    {
+      "slug": "guiro",
+      "num_samples": 22
+    },
+    {
+      "slug": "hihat-closed",
+      "num_samples": 958
+    },
+    {
+      "slug": "hihat-open",
+      "num_samples": 481
+    },
+    {
+      "slug": "kick",
+      "num_samples": 1893
+    },
+    {
+      "slug": "perc",
+      "num_samples": 380
+    },
+    {
+      "slug": "ride",
+      "num_samples": 89
+    },
+    {
+      "slug": "rim",
+      "num_samples": 367
+    },
+    {
+      "slug": "shaker",
+      "num_samples": 111
+    },
+    {
+      "slug": "snare",
+      "num_samples": 1372
+    },
+    {
+      "slug": "tambourine",
+      "num_samples": 100
+    },
+    {
+      "slug": "timbale",
+      "num_samples": 14
+    },
+    {
+      "slug": "tom",
+      "num_samples": 1259
+    },
+    {
+      "slug": "triangle",
+      "num_samples": 1
+    },
+    {
+      "slug": "unknown",
+      "num_samples": 1726
+    },
+    {
+      "slug": "wood-block",
+      "num_samples": 120
+    }
+  ],
+  "machines": [
+    "hohner-rhythm-80k",
+    "bontempi-hf222",
+    "crb-rhythmboy-480",
+    "eko-musicbox-12",
+    "elka-drumstar-80",
+    "elka-x-1000",
+    "gem-drum-15",
+    "solton-programmer-24",
+    "casio-mt-18",
+    "casio-pt-30",
+    "casio-vl-1",
+    "chaser-computer-drum-pr-80",
+    "monacor-rhythmical-choice",
+    "pearl-drum-x",
+    "visco-space-drum",
+    "korg-kpr-77",
+    "korg-kr-55",
+    "korg-kr-mini",
+    "korg-ms-10",
+    "korg-monopoly",
+    "korg-trident",
+    "boss-dr-55",
+    "roland-cr-1000",
+    "roland-cr-68",
+    "roland-cr-78",
+    "roland-cr-80",
+    "roland-cr-8000",
+    "roland-dr-55",
+    "roland-jupiter-8",
+    "roland-pb-300-rhythm-plus",
+    "roland-rhy-33",
+    "roland-rhy-55",
+    "roland-sh-09",
+    "roland-tr-55",
+    "roland-tr-606",
+    "roland-tr-808",
+    "emu-e-drum",
+    "electro-harmonix-drm-15",
+    "electro-harmonix-drm-16",
+    "electro-harmonix-spacedrum",
+    "hammond-autovari-64",
+    "linn-lm-1",
+    "mti-auto-orchestra-ao-1",
+    "mxr-185",
+    "multi-moog",
+    "new-england-digital-synclavier",
+    "oberheim-dmx",
+    "pollard-syndrum-178",
+    "simmons-drum",
+    "simmons-sds-1",
+    "simmons-sds-5",
+    "star-instruments-synare-ps-1",
+    "star-instruments-synare-3",
+    "watford-electronics-rhythm-generator",
+    "yamaha-cs-40m",
+    "yamaha-mr-10",
+    "yamaha-ps-55"
+  ]
+}

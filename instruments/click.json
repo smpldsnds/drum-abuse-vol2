@@ -1,0 +1,296 @@
+[
+  {
+    "machine_id": "multi-moog",
+    "machine_name": "Multi Moog",
+    "release_year": 1978,
+    "url_path": "multi-moog/1",
+    "file": "Filtered Clink.aiff"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Click_Fat2_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Click_Fat2_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Click_Fat2_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_C2A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_C2A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_C2A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_C2A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_T1S_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_T1S_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_T1S_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_T1S_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_MetroClick_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_C2A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_C2A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_C2S_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_C2S_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_T1A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_T1A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_T1S_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_T1S_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Trigger_B_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-jupiter-8",
+    "machine_name": "Roland Jupiter-8",
+    "release_year": 1981,
+    "url_path": "roland-jupiter-8/1",
+    "file": "Click12.wav"
+  },
+  {
+    "machine_id": "roland-jupiter-8",
+    "machine_name": "Roland Jupiter-8",
+    "release_year": 1981,
+    "url_path": "roland-jupiter-8/1",
+    "file": "Click14.wav"
+  },
+  {
+    "machine_id": "roland-jupiter-8",
+    "machine_name": "Roland Jupiter-8",
+    "release_year": 1981,
+    "url_path": "roland-jupiter-8/1",
+    "file": "Click7.wav"
+  },
+  {
+    "machine_id": "roland-jupiter-8",
+    "machine_name": "Roland Jupiter-8",
+    "release_year": 1981,
+    "url_path": "roland-jupiter-8/1",
+    "file": "Click8.wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Trigger [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Trigger [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Trigger [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Trigger [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Trigger [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Dry",
+    "file": "RHY55 Trigger.wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Trigger [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Trigger [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Trigger [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Slammed",
+    "file": "RHY55 Trigger [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Trigger [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Trigger [Long].wav"
+  }
+]

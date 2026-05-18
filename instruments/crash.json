@@ -1,0 +1,730 @@
+[
+  {
+    "machine_id": "korg-ms-10",
+    "machine_name": "Korg MS-10",
+    "release_year": 1978,
+    "url_path": "korg-ms-10/1",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "korg-kr-mini",
+    "machine_name": "Korg KR-Mini",
+    "release_year": 1979,
+    "url_path": "korg-kr-mini/1",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "elka-drumstar-80",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/1",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/2",
+    "file": "crash.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Crash [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Crash [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Crash [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Crash [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Crash [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Dry",
+    "file": "DRUM1 Crash.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Crash [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Crash [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Crash [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Slammed",
+    "file": "DRUM1 Crash [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Crash [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Crash [Long].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Crash [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Crash [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Crash [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Crash [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Crash [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Dry",
+    "file": "LM1 Crash.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Crash [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Crash [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Crash [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Slammed",
+    "file": "LM1 Crash [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Crash [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Crash [Long].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/1",
+    "file": "MXR Crash.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Crash [Bit 1].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Crash [Bit 2].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Crash [Bit 3].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Crash [Bit 4].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Crash [Bit 5].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Dry",
+    "file": "MXR Crash.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Crash [Dist 1].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Crash [Dist 2].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Crash [Dist 3].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Slammed",
+    "file": "MXR Crash [Slam].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Wet",
+    "file": "MXR Crash [Close].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Wet",
+    "file": "MXR Crash [Long].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Crash_A_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Crash_A_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Crash_A_aOrig.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Crash_B_ST.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Crash_B_ST_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Crash_B_ST_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/4",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "roland-cr-80",
+    "machine_name": "Roland CR-80",
+    "release_year": 1980,
+    "url_path": "roland-cr-80/1",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "Crash_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Crash [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Crash 1.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Crash.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Crash 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Crash 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Crash 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Crash [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Crash [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Crash [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Crash 1 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Crash [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Crash 1 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Crash 1 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Crash [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Crash [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/3",
+    "file": "CRASH.WAV"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/4",
+    "file": "Crash.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Crash [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Crash [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Crash [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Crash [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Crash [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Dry",
+    "file": "CR1000 Crash.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Crash [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Crash [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Crash [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Slammed",
+    "file": "CR1000 Crash [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Crash [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Crash [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Crash1.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Crash2.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Crash3.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Crash [Bit 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Crash [Bit 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Crash [Bit 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Crash [Bit 4].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Crash [Bit 5].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Dry",
+    "file": "MR10 Crash.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Crash [Dist 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Crash [Dist 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Crash [Dist 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Slammed",
+    "file": "MR10 Crash [Slam].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Crash [Close].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Crash [Long].wav"
+  }
+]

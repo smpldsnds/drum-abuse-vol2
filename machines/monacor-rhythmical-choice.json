@@ -1,0 +1,65 @@
+{
+  "id": "monacor-rhythmical-choice",
+  "name": "Monacor Rhythmical Choice",
+  "manufacturer": "Monacor",
+  "collection": "Japan",
+  "country": null,
+  "images": [
+    "Monacor Rhythmical Choice.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage rhythm unit; rare",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Rim",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 9,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "monacor-rhythmical-choice/1",
+      "num_samples": 9,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "Monacor BD1.wav",
+        "Monacor BD2.wav",
+        "Monacor HH1.wav",
+        "Monacor HH2.wav",
+        "Monacor RM1.wav",
+        "Monacor RM2.wav",
+        "Monacor SD1.wav",
+        "Monacor SD2.wav",
+        "Monacor SD3.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Rim",
+        "Rim",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 173708
+}

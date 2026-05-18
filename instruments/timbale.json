@@ -1,0 +1,100 @@
+[
+  {
+    "machine_id": "elka-x-1000",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "Timbal.wav"
+  },
+  {
+    "machine_id": "emu-e-drum",
+    "machine_name": "EMU E-Drum",
+    "release_year": 1981,
+    "url_path": "emu-e-drum/1",
+    "file": "Timpani.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Timba [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Timba [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Timba [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Timba [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Timba [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Dry",
+    "file": "CR8000 Timba.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Timba [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Timba [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Timba [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Slammed",
+    "file": "CR8000 Timba [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Timba [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Timba [Long].wav"
+  }
+]

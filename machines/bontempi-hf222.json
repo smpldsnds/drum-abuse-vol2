@@ -1,0 +1,55 @@
+{
+  "id": "bontempi-hf222",
+  "name": "Bontempi HF222",
+  "manufacturer": "Bontempi",
+  "collection": "Europe",
+  "country": "Italy",
+  "images": [
+    "Bontempi HF222.jpg"
+  ],
+  "release_year": 1978,
+  "release_year_approx": true,
+  "discontinued_year": 1982,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage Italian toy organ with rhythm; rare",
+  "instruments": [
+    "Clave",
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 4,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "bontempi-hf222/1",
+      "num_samples": 4,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "Bassdrum.wav",
+        "Claves.wav",
+        "Hihat.wav",
+        "Snare.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Clave",
+        "Hi-Hat Closed",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 224456
+}

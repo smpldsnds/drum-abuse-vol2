@@ -1,0 +1,323 @@
+{
+  "id": "casio-pt-30",
+  "name": "Casio PT-30",
+  "manufacturer": "Casio",
+  "collection": "Japan",
+  "country": null,
+  "images": [
+    "Casio PT-30.jpg"
+  ],
+  "release_year": 1981,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage"
+  ],
+  "notes": "Vintage mini Casio; uncommon, vintage toy",
+  "instruments": [
+    "Cymbal",
+    "FX",
+    "Hi-Hat Closed",
+    "Hi-Hat Open",
+    "Kick",
+    "Perc",
+    "Snare"
+  ],
+  "num_sets": 7,
+  "num_samples": 85,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "casio-pt-30/1",
+      "num_samples": 6,
+      "instruments": [
+        "Cymbal",
+        "FX",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "Cymbal.wav",
+        "FX.wav",
+        "HH Cl.wav",
+        "HH Op.wav",
+        "Kick.wav",
+        "Snare.wav"
+      ],
+      "sample_instruments": [
+        "Cymbal",
+        "FX",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ]
+    },
+    {
+      "path": "2",
+      "set": "2",
+      "url_path": "casio-pt-30/2",
+      "num_samples": 19,
+      "instruments": [
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Perc",
+        "Snare"
+      ],
+      "samples": [
+        "pt30-bd1.aif",
+        "pt30-bd2.aif",
+        "pt30-bd3.aif",
+        "pt30-cym1.aif",
+        "pt30-cym2.aif",
+        "pt30-cym3.aif",
+        "pt30-hh1.aif",
+        "pt30-hh2.aif",
+        "pt30-hh3.aif",
+        "pt30-hh4.aif",
+        "pt30-hh5.aif",
+        "pt30-hh6.aif",
+        "pt30-per1.aif",
+        "pt30-per2.aif",
+        "pt30-sd1.aif",
+        "pt30-sd2.aif",
+        "pt30-sd3.aif",
+        "pt30-sd4.aif",
+        "pt30-sd5.aif"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Cymbal",
+        "Cymbal",
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Perc",
+        "Perc",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/8bit Degraded [Mono]",
+      "set": "3",
+      "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+      "num_samples": 25,
+      "instruments": [
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Perc",
+        "Snare"
+      ],
+      "samples": [
+        "PT30 Bassdrum [Bit 1].wav",
+        "PT30 Bassdrum [Bit 2].wav",
+        "PT30 Bassdrum [Bit 3].wav",
+        "PT30 Bassdrum [Bit 4].wav",
+        "PT30 Bassdrum [Bit 5].wav",
+        "PT30 Closed Hi Hat [Bit 1].wav",
+        "PT30 Closed Hi Hat [Bit 2].wav",
+        "PT30 Closed Hi Hat [Bit 3].wav",
+        "PT30 Closed Hi Hat [Bit 4].wav",
+        "PT30 Closed Hi Hat [Bit 5].wav",
+        "PT30 Cymbal [Bit 1].wav",
+        "PT30 Cymbal [Bit 2].wav",
+        "PT30 Cymbal [Bit 3].wav",
+        "PT30 Cymbal [Bit 4].wav",
+        "PT30 Cymbal [Bit 5].wav",
+        "PT30 Percussion [Bit 1].wav",
+        "PT30 Percussion [Bit 2].wav",
+        "PT30 Percussion [Bit 3].wav",
+        "PT30 Percussion [Bit 4].wav",
+        "PT30 Percussion [Bit 5].wav",
+        "PT30 Snare [Bit 1].wav",
+        "PT30 Snare [Bit 2].wav",
+        "PT30 Snare [Bit 3].wav",
+        "PT30 Snare [Bit 4].wav",
+        "PT30 Snare [Bit 5].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Cymbal",
+        "Cymbal",
+        "Cymbal",
+        "Cymbal",
+        "Cymbal",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Dry",
+      "set": "3",
+      "url_path": "casio-pt-30/3/Dry",
+      "num_samples": 5,
+      "instruments": [
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Perc",
+        "Snare"
+      ],
+      "samples": [
+        "PT30 Bassdrum.wav",
+        "PT30 Closed Hi Hat.wav",
+        "PT30 Cymbal.wav",
+        "PT30 Percussion.wav",
+        "PT30 Snare.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Cymbal",
+        "Perc",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Glitch & Distort",
+      "set": "3",
+      "url_path": "casio-pt-30/3/Glitch & Distort",
+      "num_samples": 15,
+      "instruments": [
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Perc",
+        "Snare"
+      ],
+      "samples": [
+        "PT30 Bassdrum [Dist 1].wav",
+        "PT30 Bassdrum [Dist 2].wav",
+        "PT30 Bassdrum [Dist 3].wav",
+        "PT30 Closed Hi Hat [Dist 1].wav",
+        "PT30 Closed Hi Hat [Dist 2].wav",
+        "PT30 Closed Hi Hat [Dist 3].wav",
+        "PT30 Cymbal [Dist 1].wav",
+        "PT30 Cymbal [Dist 2].wav",
+        "PT30 Cymbal [Dist 3].wav",
+        "PT30 Percussion [Dist 1].wav",
+        "PT30 Percussion [Dist 2].wav",
+        "PT30 Percussion [Dist 3].wav",
+        "PT30 Snare [Dist 1].wav",
+        "PT30 Snare [Dist 2].wav",
+        "PT30 Snare [Dist 3].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Cymbal",
+        "Cymbal",
+        "Cymbal",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Slammed",
+      "set": "3",
+      "url_path": "casio-pt-30/3/Slammed",
+      "num_samples": 5,
+      "instruments": [
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Perc",
+        "Snare"
+      ],
+      "samples": [
+        "PT30 Bassdrum [Slam].wav",
+        "PT30 Closed Hi Hat [Slam].wav",
+        "PT30 Cymbal [Slam].wav",
+        "PT30 Percussion [Slam].wav",
+        "PT30 Snare [Slam].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Cymbal",
+        "Perc",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Wet",
+      "set": "3",
+      "url_path": "casio-pt-30/3/Wet",
+      "num_samples": 10,
+      "instruments": [
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Perc",
+        "Snare"
+      ],
+      "samples": [
+        "PT30 Bassdrum [Close].wav",
+        "PT30 Bassdrum [Long].wav",
+        "PT30 Closed Hi Hat [Close].wav",
+        "PT30 Closed Hi Hat [Long].wav",
+        "PT30 Cymbal [Close].wav",
+        "PT30 Cymbal [Long].wav",
+        "PT30 Percussion [Close].wav",
+        "PT30 Percussion [Long].wav",
+        "PT30 Snare [Close].wav",
+        "PT30 Snare [Long].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Cymbal",
+        "Cymbal",
+        "Perc",
+        "Perc",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 5913494
+}

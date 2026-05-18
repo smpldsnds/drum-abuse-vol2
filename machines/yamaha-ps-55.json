@@ -1,0 +1,76 @@
+{
+  "id": "yamaha-ps-55",
+  "name": "Yamaha PS-55",
+  "manufacturer": "Yamaha",
+  "collection": "Yamaha",
+  "country": null,
+  "images": [
+    "Yamaha PS-55.jpg"
+  ],
+  "release_year": 1981,
+  "release_year_approx": true,
+  "discontinued_year": 1985,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage"
+  ],
+  "notes": "Yamaha portable keyboard; uncommon",
+  "instruments": [
+    "Bongo",
+    "Clap",
+    "Cowbell",
+    "Hi-Hat Closed",
+    "Hi-Hat Open",
+    "Kick",
+    "Ride",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 11,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "yamaha-ps-55/1",
+      "num_samples": 11,
+      "instruments": [
+        "Bongo",
+        "Clap",
+        "Cowbell",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
+        "Kick",
+        "Ride",
+        "Snare"
+      ],
+      "samples": [
+        "Acoustic Bass Drum.wav",
+        "Acoustic Snare.wav",
+        "Arpeggio1.wav",
+        "Bass1.wav",
+        "Bass2.wav",
+        "Cowbell.wav",
+        "Hand Clap.wav",
+        "Low Bongo.wav",
+        "Open High Hat.wav",
+        "Pedal High Hat.wav",
+        "Ride Cymbal.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Snare",
+        "",
+        "",
+        "",
+        "Cowbell",
+        "Clap",
+        "Bongo",
+        "Hi-Hat Open",
+        "Hi-Hat Closed",
+        "Ride"
+      ]
+    }
+  ],
+  "total_bytes": 161194
+}

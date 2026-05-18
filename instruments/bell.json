@@ -1,0 +1,86 @@
+[
+  {
+    "machine_id": "korg-kr-mini",
+    "machine_name": "Korg KR-Mini",
+    "release_year": 1979,
+    "url_path": "korg-kr-mini/1",
+    "file": "Bell.wav"
+  },
+  {
+    "machine_id": "yamaha-cs-40m",
+    "machine_name": "Yamaha CS-40M",
+    "release_year": 1979,
+    "url_path": "yamaha-cs-40m/1",
+    "file": "Bell.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_A_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_A_C2S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_A_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_A_T1S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_A_aOrig.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_B_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_B_C2S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_B_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_B_T1S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Bell_B_aOrig.wav"
+  }
+]

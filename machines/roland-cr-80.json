@@ -1,0 +1,81 @@
+{
+  "id": "roland-cr-80",
+  "name": "Roland CR-80",
+  "manufacturer": "Roland",
+  "collection": "Roland",
+  "country": null,
+  "images": [
+    "Roland CR-80.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage CompuRhythm; rare",
+  "instruments": [
+    "Crash",
+    "FX",
+    "Hi-Hat Closed",
+    "Hi-Hat Open",
+    "Kick",
+    "Ride",
+    "Snare",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 13,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "roland-cr-80/1",
+      "num_samples": 13,
+      "instruments": [
+        "Crash",
+        "FX",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
+        "Kick",
+        "Ride",
+        "Snare",
+        "Tom"
+      ],
+      "samples": [
+        "Ahh.wav",
+        "BassDrum.wav",
+        "Chh.wav",
+        "Crash.wav",
+        "Ha.wav",
+        "Hey.wav",
+        "Ohh.wav",
+        "Ride.wav",
+        "Scratch1.wav",
+        "Scratch2.wav",
+        "Snare.wav",
+        "Tom.wav",
+        "Uuh.wav"
+      ],
+      "sample_instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Hi-Hat Closed",
+        "Crash",
+        "",
+        "",
+        "Hi-Hat Open",
+        "Ride",
+        "FX",
+        "FX",
+        "Snare",
+        "Tom",
+        ""
+      ]
+    }
+  ],
+  "total_bytes": 593166
+}

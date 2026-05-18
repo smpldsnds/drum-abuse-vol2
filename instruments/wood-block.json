@@ -1,0 +1,842 @@
+[
+  {
+    "machine_id": "crb-rhythmboy-480",
+    "machine_name": "CRB RhythmBoy-480",
+    "release_year": 1978,
+    "url_path": "crb-rhythmboy-480/1",
+    "file": "Wood.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/3",
+    "file": "CR78Woodblock.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/3",
+    "file": "CR78Woodblock2.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Wood1_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Wood2_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Wood3_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Wood4_CR-78.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "Wood1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "Wood2.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Wood Block 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Wood Block 1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Wood Block 2.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Wood Block 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Wood Block 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Wood Block 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Wood Block 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Wood Block 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Wood Block 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Wood Block 1 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Wood Block 2 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Wood Block 1 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Wood Block 1 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Wood Block 2 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Wood Block 2 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "WOOD1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "WOOD2.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "WOOD1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "WOOD2.WAV"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/1",
+    "file": "MXR woodblock.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Wood Block [Bit 1].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Wood Block [Bit 2].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Wood Block [Bit 3].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Wood Block [Bit 4].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Wood Block [Bit 5].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Dry",
+    "file": "MXR Wood Block.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Wood Block [Dist 1].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Wood Block [Dist 2].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Wood Block [Dist 3].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Slammed",
+    "file": "MXR Wood Block [Slam].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Wet",
+    "file": "MXR Wood Block [Close].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Wet",
+    "file": "MXR Wood Block [Long].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_A_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_A_C2S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_A_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_A_T1S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_A_aOrig.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_B_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_B_C2S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_B_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_B_T1S.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_Block_B_aOrig.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/4",
+    "file": "Woodblock.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/1",
+    "file": "Wood.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Wood [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Wood [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Wood [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Wood [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Wood [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Dry",
+    "file": "PB300 Wood.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Wood [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Wood [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Wood [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Slammed",
+    "file": "PB300 Wood [Slam].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Wet",
+    "file": "PB300 Wood [Close].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Wet",
+    "file": "PB300 Wood [Long].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Cass_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Clean_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat1_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat2_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat2_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat2_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat2_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat2_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Fat2_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape1_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Block_Tape2_R8.wav"
+  }
+]

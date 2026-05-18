@@ -1,0 +1,77 @@
+{
+  "id": "hohner-rhythm-80k",
+  "name": "Hohner Rhythm-80K",
+  "manufacturer": "Hohner",
+  "collection": "Europe",
+  "country": "Germany",
+  "images": [
+    "Hohner Rhythm-80K.JPG"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage German rhythm unit; rare",
+  "instruments": [
+    "Clave",
+    "Conga",
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 14,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "hohner-rhythm-80k/1",
+      "num_samples": 14,
+      "instruments": [
+        "Clave",
+        "Conga",
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "BD1.wav",
+        "BD2.wav",
+        "Clave1.wav",
+        "Clave2.wav",
+        "Clave3.wav",
+        "Conga1.wav",
+        "Conga2.wav",
+        "DFill.wav",
+        "Hihat1.wav",
+        "Hihat2.wav",
+        "Hihat3.wav",
+        "Snare1.wav",
+        "Snare2.wav",
+        "Snare3.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Clave",
+        "Clave",
+        "Clave",
+        "Conga",
+        "Conga",
+        "",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 265572
+}

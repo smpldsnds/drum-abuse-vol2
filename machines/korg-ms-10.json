@@ -1,0 +1,74 @@
+{
+  "id": "korg-ms-10",
+  "name": "Korg MS-10",
+  "manufacturer": "Korg",
+  "collection": "Korg",
+  "country": null,
+  "images": [
+    "Korg MS-10.jpg"
+  ],
+  "release_year": 1978,
+  "release_year_approx": false,
+  "discontinued_year": 1983,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "collectible",
+    "modular"
+  ],
+  "notes": "Vintage semi-modular analog synth; collectible, valuable",
+  "instruments": [
+    "Clap",
+    "Crash",
+    "Hi-Hat Closed",
+    "Hi-Hat Open",
+    "Kick",
+    "Snare",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 10,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "korg-ms-10/1",
+      "num_samples": 10,
+      "instruments": [
+        "Clap",
+        "Crash",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare",
+        "Tom"
+      ],
+      "samples": [
+        "Clap.wav",
+        "Crash.wav",
+        "HHC.wav",
+        "HHO.wav",
+        "Kick.wav",
+        "Snare1.wav",
+        "Snare2.wav",
+        "Tom 1.wav",
+        "Tom 2.wav",
+        "Tom 3.wav"
+      ],
+      "sample_instruments": [
+        "Clap",
+        "Crash",
+        "Hi-Hat Closed",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare",
+        "Snare",
+        "Tom",
+        "Tom",
+        "Tom"
+      ]
+    }
+  ],
+  "total_bytes": 529512
+}

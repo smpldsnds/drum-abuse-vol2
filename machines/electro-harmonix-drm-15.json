@@ -1,0 +1,77 @@
+{
+  "id": "electro-harmonix-drm-15",
+  "name": "Electro Harmonix DRM-15",
+  "manufacturer": "Electro Harmonix",
+  "collection": "Usa_Uk",
+  "country": null,
+  "images": [
+    "Electro-Harmonix DRM-15.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage analog drum machine; rare",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 15,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "electro-harmonix-drm-15/1",
+      "num_samples": 15,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare",
+        "Tom"
+      ],
+      "samples": [
+        "BassDrum1.wav",
+        "BassDrum2.wav",
+        "HH_1.wav",
+        "HH_2.wav",
+        "HH_3.wav",
+        "HH_4.wav",
+        "HH_5.wav",
+        "SnareDrum_1.wav",
+        "SnareDrum_2.wav",
+        "SnareDrum_clp1.wav",
+        "SnareDrum_clp2.wav",
+        "SnareDrum_rim1.wav",
+        "SnareDrum_rim2.wav",
+        "Tom1.wav",
+        "Tom2.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Tom",
+        "Tom"
+      ]
+    }
+  ],
+  "total_bytes": 749012
+}

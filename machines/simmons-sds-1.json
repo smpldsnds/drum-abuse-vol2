@@ -1,0 +1,95 @@
+{
+  "id": "simmons-sds-1",
+  "name": "Simmons SDS-1",
+  "manufacturer": "Simmons",
+  "collection": "Usa_Uk",
+  "country": null,
+  "images": [
+    "Simmons SDS-1.jpg"
+  ],
+  "release_year": 1981,
+  "release_year_approx": true,
+  "discontinued_year": 1985,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "collectible"
+  ],
+  "notes": "Early Simmons drum brain; vintage, collectible",
+  "instruments": [
+    "Clap",
+    "Cymbal",
+    "Kick",
+    "Rim",
+    "Snare",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 22,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "simmons-sds-1/1",
+      "num_samples": 22,
+      "instruments": [
+        "Clap",
+        "Cymbal",
+        "Kick",
+        "Rim",
+        "Snare",
+        "Tom"
+      ],
+      "samples": [
+        "BassDrum1.wav",
+        "BassDrum2.wav",
+        "CLP.wav",
+        "CY1.WAV",
+        "CY2.WAV",
+        "HT1.wav",
+        "HT2.wav",
+        "HT3.WAV",
+        "LT1.wav",
+        "LT2.wav",
+        "LT3.WAV",
+        "LT4.WAV",
+        "MT1.wav",
+        "MT2.wav",
+        "MT3.WAV",
+        "RM1.WAV",
+        "RM2.WAV",
+        "SnareDrum1.wav",
+        "SnareDrum2.wav",
+        "SnareDrum3.wav",
+        "SnareDrum4.wav",
+        "SnareDrum5.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Clap",
+        "Cymbal",
+        "Cymbal",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Tom",
+        "Rim",
+        "Rim",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 1798182
+}

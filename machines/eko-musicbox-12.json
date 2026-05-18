@@ -1,0 +1,69 @@
+{
+  "id": "eko-musicbox-12",
+  "name": "EKO MusicBox-12",
+  "manufacturer": "EKO",
+  "collection": "Europe",
+  "country": "Italy",
+  "images": [
+    "EKO MusicBox-12.jpg"
+  ],
+  "release_year": 1978,
+  "release_year_approx": true,
+  "discontinued_year": 1983,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage Italian rhythm unit; rare",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 12,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "eko-musicbox-12/1",
+      "num_samples": 12,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "BassDrum.wav",
+        "HH1.wav",
+        "HH2.wav",
+        "HH3.wav",
+        "HH4.wav",
+        "PRC1.wav",
+        "PRC2.wav",
+        "PRC3.wav",
+        "PRC4.wav",
+        "PRC5.wav",
+        "SnareDrum1.wav",
+        "SnareDrum2.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 304586
+}

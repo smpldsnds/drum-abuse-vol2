@@ -1,0 +1,313 @@
+{
+  "id": "watford-electronics-rhythm-generator",
+  "name": "Watford Electronics Rhythm-Generator",
+  "manufacturer": "Watford Electronics",
+  "collection": "Usa_Uk",
+  "country": null,
+  "images": [
+    "Watford Electronics Rhythm-Generator.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1985,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "very_rare",
+    "boutique"
+  ],
+  "notes": "UK boutique rhythm unit; very rare",
+  "instruments": [
+    "Clave",
+    "Hi-Hat Closed",
+    "Hi-Hat Open",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 7,
+  "num_samples": 84,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "watford-electronics-rhythm-generator/1",
+      "num_samples": 6,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "Bd.wav",
+        "Clav.wav",
+        "HH_2.wav",
+        "HH_3.wav",
+        "Sd.wav",
+        "Sd2.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Clave",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "2",
+      "set": "2",
+      "url_path": "watford-electronics-rhythm-generator/2",
+      "num_samples": 6,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "WAT_BD.WAV",
+        "WAT_CLAV.WAV",
+        "WAT_HH2.WAV",
+        "WAT_HH3.WAV",
+        "WAT_SD.WAV",
+        "WAT_SD2.WAV"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Clave",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/8bit Degraded [Mono]",
+      "set": "3",
+      "url_path": "watford-electronics-rhythm-generator/3/8bit Degraded [Mono]",
+      "num_samples": 30,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "WTFD Bassdrum [Bit 1].wav",
+        "WTFD Bassdrum [Bit 2].wav",
+        "WTFD Bassdrum [Bit 3].wav",
+        "WTFD Bassdrum [Bit 4].wav",
+        "WTFD Bassdrum [Bit 5].wav",
+        "WTFD Claves [Bit 1].wav",
+        "WTFD Claves [Bit 2].wav",
+        "WTFD Claves [Bit 3].wav",
+        "WTFD Claves [Bit 4].wav",
+        "WTFD Claves [Bit 5].wav",
+        "WTFD Open Hi Hat 1 [Bit 1].wav",
+        "WTFD Open Hi Hat 1 [Bit 2].wav",
+        "WTFD Open Hi Hat 1 [Bit 3].wav",
+        "WTFD Open Hi Hat 1 [Bit 4].wav",
+        "WTFD Open Hi Hat 1 [Bit 5].wav",
+        "WTFD Open Hi Hat 2 [Bit 1].wav",
+        "WTFD Open Hi Hat 2 [Bit 2].wav",
+        "WTFD Open Hi Hat 2 [Bit 3].wav",
+        "WTFD Open Hi Hat 2 [Bit 4].wav",
+        "WTFD Open Hi Hat 2 [Bit 5].wav",
+        "WTFD Snare 1 [Bit 1].wav",
+        "WTFD Snare 1 [Bit 2].wav",
+        "WTFD Snare 1 [Bit 3].wav",
+        "WTFD Snare 1 [Bit 4].wav",
+        "WTFD Snare 1 [Bit 5].wav",
+        "WTFD Snare 2 [Bit 1].wav",
+        "WTFD Snare 2 [Bit 2].wav",
+        "WTFD Snare 2 [Bit 3].wav",
+        "WTFD Snare 2 [Bit 4].wav",
+        "WTFD Snare 2 [Bit 5].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Clave",
+        "Clave",
+        "Clave",
+        "Clave",
+        "Clave",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Dry",
+      "set": "3",
+      "url_path": "watford-electronics-rhythm-generator/3/Dry",
+      "num_samples": 6,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "WTFD Bassdrum.wav",
+        "WTFD Claves.wav",
+        "WTFD Open Hi Hat 1.wav",
+        "WTFD Open Hi Hat 2.wav",
+        "WTFD Snare 1.wav",
+        "WTFD Snare 2.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Clave",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Glitch & Distort",
+      "set": "3",
+      "url_path": "watford-electronics-rhythm-generator/3/Glitch & Distort",
+      "num_samples": 18,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "WTFD Bassdrum [Dist 1].wav",
+        "WTFD Bassdrum [Dist 2].wav",
+        "WTFD Bassdrum [Dist 3].wav",
+        "WTFD Claves [Dist 1].wav",
+        "WTFD Claves [Dist 2].wav",
+        "WTFD Claves [Dist 3].wav",
+        "WTFD Open Hi Hat 1 [Dist 1].wav",
+        "WTFD Open Hi Hat 1 [Dist 2].wav",
+        "WTFD Open Hi Hat 1 [Dist 3].wav",
+        "WTFD Open Hi Hat 2 [Dist 1].wav",
+        "WTFD Open Hi Hat 2 [Dist 2].wav",
+        "WTFD Open Hi Hat 2 [Dist 3].wav",
+        "WTFD Snare 1 [Dist 1].wav",
+        "WTFD Snare 1 [Dist 2].wav",
+        "WTFD Snare 1 [Dist 3].wav",
+        "WTFD Snare 2 [Dist 1].wav",
+        "WTFD Snare 2 [Dist 2].wav",
+        "WTFD Snare 2 [Dist 3].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Clave",
+        "Clave",
+        "Clave",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Slammed",
+      "set": "3",
+      "url_path": "watford-electronics-rhythm-generator/3/Slammed",
+      "num_samples": 6,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "WTFD Bassdrum [Slam].wav",
+        "WTFD Claves [Slam].wav",
+        "WTFD Open Hi Hat 1 [Slam].wav",
+        "WTFD Open Hi Hat 2 [Slam].wav",
+        "WTFD Snare 1 [Slam].wav",
+        "WTFD Snare 2 [Slam].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Clave",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "3/Wet",
+      "set": "3",
+      "url_path": "watford-electronics-rhythm-generator/3/Wet",
+      "num_samples": 12,
+      "instruments": [
+        "Clave",
+        "Hi-Hat Open",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "WTFD Bassdrum [Close].wav",
+        "WTFD Bassdrum [Long].wav",
+        "WTFD Claves [Close].wav",
+        "WTFD Claves [Long].wav",
+        "WTFD Open Hi Hat 1 [Close].wav",
+        "WTFD Open Hi Hat 1 [Long].wav",
+        "WTFD Open Hi Hat 2 [Close].wav",
+        "WTFD Open Hi Hat 2 [Long].wav",
+        "WTFD Snare 1 [Close].wav",
+        "WTFD Snare 1 [Long].wav",
+        "WTFD Snare 2 [Close].wav",
+        "WTFD Snare 2 [Long].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Clave",
+        "Clave",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Hi-Hat Open",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 6464502
+}

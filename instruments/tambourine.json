@@ -1,0 +1,702 @@
+[
+  {
+    "machine_id": "crb-rhythmboy-480",
+    "machine_name": "CRB RhythmBoy-480",
+    "release_year": 1978,
+    "url_path": "crb-rhythmboy-480/1",
+    "file": "Tamb.wav"
+  },
+  {
+    "machine_id": "elka-x-1000",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "Tambourine.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
+    "file": "Reverb Roland CR-78 Sample Pack_Tamb1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
+    "file": "Reverb Roland CR-78 Sample Pack_Tamb2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
+    "file": "Reverb Roland CR-78 Sample Pack_Tamb3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Tamborine",
+    "file": "Reverb Roland CR-78 Sample Pack_Tamb4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Tamb1_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Tamb2_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Tamb3_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Tamb4_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Tamb [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Tamb [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Tamb [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Tamb [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Tamb [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Dry",
+    "file": "CR78 Tamb.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Tamb [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Tamb [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Tamb [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Slammed",
+    "file": "CR78 Tamb [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Tamb [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Tamb [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_01A_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_01B_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_02A_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_02B_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_03A_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_03B_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_04A_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Tamb_Acc_04B._aOrig.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Tamb_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Tamb_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Tamb_01_TechVari.wav"
+  },
+  {
+    "machine_id": "korg-kr-mini",
+    "machine_name": "Korg KR-Mini",
+    "release_year": 1979,
+    "url_path": "korg-kr-mini/1",
+    "file": "Tambourine.wav"
+  },
+  {
+    "machine_id": "elka-drumstar-80",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "GatorTambourine.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/1",
+    "file": "Tamb.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/2",
+    "file": "tamb.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Tambourine [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Tambourine [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Tambourine [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Tambourine [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Tambourine [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Dry",
+    "file": "DRUM1 Tambourine.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Tambourine [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Tambourine [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Tambourine [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Slammed",
+    "file": "DRUM1 Tambourine [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Tambourine [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Tambourine [Long].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_Tamb_C2A.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_Tamb_aOrig.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Tamb [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Tamb [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Tamb [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Tamb [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Tamb [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Dry",
+    "file": "LM1 Tamb.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Tamb [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Tamb [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Tamb [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Slammed",
+    "file": "LM1 Tamb [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Tamb [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Tamb [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "Tamb_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 3 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 3 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 3 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 3 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Tamb 3 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Tamb 1.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Tamb 2.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Tamb 3.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 3 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 3 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Tamb 3 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Tamb 1 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Tamb 2 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Tamb 3 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Tamb 1 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Tamb 1 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Tamb 2 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Tamb 2 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Tamb 3 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Tamb 3 [Long].wav"
+  }
+]

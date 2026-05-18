@@ -1,0 +1,3152 @@
+[
+  {
+    "machine_id": "crb-rhythmboy-480",
+    "machine_name": "CRB RhythmBoy-480",
+    "release_year": 1978,
+    "url_path": "crb-rhythmboy-480/1",
+    "file": "Cymbal.wav"
+  },
+  {
+    "machine_id": "elka-x-1000",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "Cymbell.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Cymbal",
+    "file": "Reverb Roland CR-78 Sample Pack_Cymbal.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Dry",
+    "file": "CR78 Cymbal.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Slammed",
+    "file": "CR78 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-cym1.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-cym2.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Dry",
+    "file": "V64 Cymbal.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Slammed",
+    "file": "V64 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Wet",
+    "file": "V64 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Wet",
+    "file": "V64 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "CYM1.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "CYM2.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/1",
+    "file": "KR55CYMB.WAV"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Dry",
+    "file": "KR55 Cymbal.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Slammed",
+    "file": "KR55 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Wet",
+    "file": "KR55 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Wet",
+    "file": "KR55 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/3",
+    "file": "KR55CYMB.aif"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.cym1.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.cym2.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.cym3.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.cym4.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/5",
+    "file": "Cymb.wav"
+  },
+  {
+    "machine_id": "yamaha-cs-40m",
+    "machine_name": "Yamaha CS-40M",
+    "release_year": 1979,
+    "url_path": "yamaha-cs-40m/1",
+    "file": "Cymbal 1.wav"
+  },
+  {
+    "machine_id": "yamaha-cs-40m",
+    "machine_name": "Yamaha CS-40M",
+    "release_year": 1979,
+    "url_path": "yamaha-cs-40m/1",
+    "file": "Cymbal 2.wav"
+  },
+  {
+    "machine_id": "mti-auto-orchestra-ao-1",
+    "machine_name": "MTI Auto Orchestra AO-1",
+    "release_year": 1980,
+    "url_path": "mti-auto-orchestra-ao-1/1",
+    "file": "Cymb1.wav"
+  },
+  {
+    "machine_id": "mti-auto-orchestra-ao-1",
+    "machine_name": "MTI Auto Orchestra AO-1",
+    "release_year": 1980,
+    "url_path": "mti-auto-orchestra-ao-1/1",
+    "file": "Cymb2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym-Kult_C2A_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym-Kult_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym-Kult_T1A_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym-Kult_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym-Kult_aOrig_ST_.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808CymLong-R8_C2A_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808CymLong-R8_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808CymLong-R8_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808CymLow-R8_C2A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808CymLow-R8_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808CymLow-R8_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_01-R8_C2A_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_01-R8_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_01-R8_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_02-R8_C2A_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_02-R8_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_02-R8_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_03-R8_C2A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_03-R8_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Cym_03-R8_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY0000.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY0010.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY0025.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY0050.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY0075.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY1000.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY1010.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY1025.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY1050.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY1075.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY2500.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY2510.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY2525.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY2550.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY2575.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY5000.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY5010.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY5025.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY5050.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY5075.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY7500.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY7510.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY7525.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY7550.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CY7575.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/13",
+    "file": "Rvrscymb.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_001.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_002.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_003.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_004.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_005.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_006.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_007.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_008.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_009.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_010.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_011.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_012.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_013.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_014.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_015.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_016.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_017.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_018.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_019.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_020.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_021.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_022.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_023.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_024.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_025.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_cymbal_026.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_01_Handy_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_01_PJPJ_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_01_techVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_02_Handy_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_02_PJPJ_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_02_techVari_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_03_Handy_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_03_PJPJ_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_03_techVari_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_04_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_04_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_04_techVari..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_05_Handy_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_05_PJPJ_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_05_techVari_st..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_06_PJPJ_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_06_techVari_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_07_techVari_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Cym_08_PJPJ_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-02.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-03.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-04.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-05.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-06.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-07.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-08.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-09.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/17",
+    "file": "TR-808 Cymbal-10.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym01.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym02.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym03.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym04.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym05.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym06.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym07.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym08.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808cym09.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_1_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_1_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_1_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_1_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_1_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_1_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_2_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_2_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_2_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_2_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_2_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_2_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_3_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_3_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_3_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_3_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_3_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_3_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_4_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_4_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_4_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_4_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_4_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_4_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_5_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_5_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_5_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_5_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_5_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_5_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_6_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_6_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_6_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_6_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_6_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_6_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_7_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_7_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_7_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_7_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_7_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_7_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_8_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_8_Orig_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_8_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_8_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_8_TapeSat_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_8_Tape_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/Cymbal",
+    "file": "808CY_Rev.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/6/Roland TR-808 lofi set",
+    "file": "rvrscymb.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/8",
+    "file": "Cymbal-high_TR-808.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/8",
+    "file": "Cymbal_low_TR-808.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Dry",
+    "file": "TR808 Cymbal.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Slammed",
+    "file": "TR808 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Wet",
+    "file": "TR808 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Cymbal 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Dry",
+    "file": "COMPU Cymbal 1.wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Dry",
+    "file": "COMPU Cymbal 2.wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Cymbal 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Cymbal 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Cymbal 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Cymbal 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Cymbal 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Cymbal 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Slammed",
+    "file": "COMPU Cymbal 1 [Slam].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Slammed",
+    "file": "COMPU Cymbal 2 [Slam].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Cymbal 1 [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Cymbal 1 [Long].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Cymbal 2 [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Cymbal 2 [Long].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/1",
+    "file": "Cymbal.wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-cym1.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-cym2.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-cym3.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Dry",
+    "file": "PT30 Cymbal.wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Glitch & Distort",
+    "file": "PT30 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Glitch & Distort",
+    "file": "PT30 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Glitch & Distort",
+    "file": "PT30 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Slammed",
+    "file": "PT30 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Wet",
+    "file": "PT30 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Wet",
+    "file": "PT30 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "CYM1.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "CYM2.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "CYM3.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Dry",
+    "file": "DRM16 Cymbal.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Slammed",
+    "file": "DRM16 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Wet",
+    "file": "DRM16 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Wet",
+    "file": "DRM16 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/1",
+    "file": "KPRCYMBL.WAV"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Dry",
+    "file": "KPR77 Cymbal.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Glitch & Distort",
+    "file": "KPR77 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Glitch & Distort",
+    "file": "KPR77 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Glitch & Distort",
+    "file": "KPR77 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Slammed",
+    "file": "KPR77 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Wet",
+    "file": "KPR77 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Wet",
+    "file": "KPR77 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/3",
+    "file": "KPRCYMBL.aif"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_C2A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_C2A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_C2A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_C2A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_T1A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_T1A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_T1A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_T1A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_AC_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_C2A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_C2A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_C2A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_C2A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_T1A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_T1A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_T1A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_T1A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_X1_ST.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_X2_ST.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_Cym_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/6",
+    "file": "Cymbl.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "Ridecymb_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 1]",
+    "file": "CR8000Cymbal.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 2]",
+    "file": "CR8KCYMB.WAV"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 2]",
+    "file": "CRCYMB.WAV"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 3]",
+    "file": "CR8KCYMB.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000cym02.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000cym04.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000cym06.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000cym08.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000cym11.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000cym12.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Dry",
+    "file": "CR8000 Cymbal.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Slammed",
+    "file": "CR8000 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Cass_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Cass_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Cass_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Cass_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Cass_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Cass_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Clean_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Clean_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Clean_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Clean_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Clean_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Clean_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1x_st_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1x_st_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1x_st_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1x_st_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1x_st_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat1x_st_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat2_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat2_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat2_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat2_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat2_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Fat2_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Tape_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Tape_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Tape_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Tape_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Tape_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_Cym_Tape_R6.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/1",
+    "file": "TR606Cymb01.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/1",
+    "file": "TR606Cymb02.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/1",
+    "file": "TR606Cymb03.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/1",
+    "file": "TR606Cymb04.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/1",
+    "file": "TR606Cymb05.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/1",
+    "file": "TR606Cymb_OD.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/2",
+    "file": "606cymbal.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/2",
+    "file": "606cymbalacc.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal1.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal2.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal3.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal4.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal5.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal6.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal7.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/3",
+    "file": "cymbal8.aif"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/4",
+    "file": "Cymb2_TR-606.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/4",
+    "file": "Cymb_TR-606.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Dry",
+    "file": "TR606 Cymbal.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Glitch & Distort",
+    "file": "TR606 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Glitch & Distort",
+    "file": "TR606 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Glitch & Distort",
+    "file": "TR606 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Slammed",
+    "file": "TR606 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Wet",
+    "file": "TR606 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Wet",
+    "file": "TR606 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Cymb01.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Cymb02.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Cymb03.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Cymb04.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Cymb05.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Cymb_OD.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_Cym_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_Cym_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_Cym_01_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_Cym_02_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_Cym_02_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_Cym_02_TechVari_st.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/8",
+    "file": "TR-606_Cymbal.wav"
+  },
+  {
+    "machine_id": "simmons-sds-1",
+    "machine_name": "Simmons SDS-1",
+    "release_year": 1981,
+    "url_path": "simmons-sds-1/1",
+    "file": "CY1.WAV"
+  },
+  {
+    "machine_id": "simmons-sds-1",
+    "machine_name": "Simmons SDS-1",
+    "release_year": 1981,
+    "url_path": "simmons-sds-1/1",
+    "file": "CY2.WAV"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/1",
+    "file": "cymbal_YAMAHA_MR10.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Cymbal [Bit 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Cymbal [Bit 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Cymbal [Bit 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Cymbal [Bit 4].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Cymbal [Bit 5].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Dry",
+    "file": "MR10 Cymbal.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Cymbal [Dist 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Cymbal [Dist 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Cymbal [Dist 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Slammed",
+    "file": "MR10 Cymbal [Slam].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Cymbal [Close].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Cymbal [Long].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/3",
+    "file": "ccymbal.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_Cym_C2A-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_Cym_C2A-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_Cym_T1A-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_Cym_T1A-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_Cym_aOrig-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_Cym_aOrig-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/5",
+    "file": "Cymbal(High).wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/5",
+    "file": "Cymbal(Low).wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/5",
+    "file": "Cymbal(Medium).wav"
+  }
+]

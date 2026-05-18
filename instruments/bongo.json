@@ -1,0 +1,576 @@
+[
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Bongo",
+    "file": "Reverb Roland CR-78 Sample Pack_Bongo_High.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Bongo",
+    "file": "Reverb Roland CR-78 Sample Pack_Bongo_Low.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Hi [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Hi [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Hi [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Hi [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Hi [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Low [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Low [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Low [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Low [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Bongo Low [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Dry",
+    "file": "CR78 Bongo Hi.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Dry",
+    "file": "CR78 Bongo Low.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Bongo Hi [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Bongo Hi [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Bongo Hi [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Bongo Low [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Bongo Low [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Bongo Low [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Slammed",
+    "file": "CR78 Bongo Hi [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Slammed",
+    "file": "CR78 Bongo Low [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Bongo Hi [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Bongo Hi [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Bongo Low [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Bongo Low [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Bongo_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Bongo_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Bongo_01_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Bongo_02_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Bongo_02_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Bongo_02_TechVari.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Bongo [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Bongo [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Bongo [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Bongo [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Bongo [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Dry",
+    "file": "DRUM1 Bongo.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Bongo [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Bongo [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Bongo [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Slammed",
+    "file": "DRUM1 Bongo [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Bongo [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Bongo [Long].wav"
+  },
+  {
+    "machine_id": "mti-auto-orchestra-ao-1",
+    "machine_name": "MTI Auto Orchestra AO-1",
+    "release_year": 1980,
+    "url_path": "mti-auto-orchestra-ao-1/1",
+    "file": "Bongo.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Bongo [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Bongo [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Bongo [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Bongo [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Bongo [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Dry",
+    "file": "CR1000 Bongo.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Bongo [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Bongo [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Bongo [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Slammed",
+    "file": "CR1000 Bongo [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Bongo [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Bongo [Long].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Bongo 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Dry",
+    "file": "RHY33 Bongo 1.wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Dry",
+    "file": "RHY33 Bongo 2.wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Bongo 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Bongo 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Bongo 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Bongo 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Bongo 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Bongo 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Slammed",
+    "file": "RHY33 Bongo 1 [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Slammed",
+    "file": "RHY33 Bongo 2 [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Wet",
+    "file": "RHY33 Bongo 1 [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Wet",
+    "file": "RHY33 Bongo 1 [Long].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Wet",
+    "file": "RHY33 Bongo 2 [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Wet",
+    "file": "RHY33 Bongo 2 [Long].wav"
+  },
+  {
+    "machine_id": "yamaha-ps-55",
+    "machine_name": "Yamaha PS-55",
+    "release_year": 1981,
+    "url_path": "yamaha-ps-55/1",
+    "file": "Low Bongo.wav"
+  }
+]

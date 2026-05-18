@@ -1,0 +1,1591 @@
+[
+  {
+    "machine_id": "bontempi-hf222",
+    "machine_name": "Bontempi HF222",
+    "release_year": 1978,
+    "url_path": "bontempi-hf222/1",
+    "file": "Claves.wav"
+  },
+  {
+    "machine_id": "crb-rhythmboy-480",
+    "machine_name": "CRB RhythmBoy-480",
+    "release_year": 1978,
+    "url_path": "crb-rhythmboy-480/1",
+    "file": "Clave.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Clave [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Clave [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Clave [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Clave [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Clave [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Dry",
+    "file": "CR78 Clave.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Clave [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Clave [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Clave [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Slammed",
+    "file": "CR78 Clave [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Clave [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Clave [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2S_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2S_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2S_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_C2S_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1S_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1S_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1S_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_T1S_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_X1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_X2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_Clave_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Clave_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Clave_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_Clave_01_TechVari.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Claves [Bit 1].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Claves [Bit 2].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Claves [Bit 3].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Claves [Bit 4].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Claves [Bit 5].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Dry",
+    "file": "V64 Claves.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Claves [Dist 1].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Claves [Dist 2].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Claves [Dist 3].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Slammed",
+    "file": "V64 Claves [Slam].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Wet",
+    "file": "V64 Claves [Close].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Wet",
+    "file": "V64 Claves [Long].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Clave [Bit 1].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Clave [Bit 2].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Clave [Bit 3].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Clave [Bit 4].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Clave [Bit 5].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Dry",
+    "file": "KR55 Clave.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Clave [Dist 1].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Clave [Dist 2].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Clave [Dist 3].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Slammed",
+    "file": "KR55 Clave [Slam].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Wet",
+    "file": "KR55 Clave [Close].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Wet",
+    "file": "KR55 Clave [Long].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/5",
+    "file": "Clav.wav"
+  },
+  {
+    "machine_id": "elka-drumstar-80",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "Clave.wav"
+  },
+  {
+    "machine_id": "hohner-rhythm-80k",
+    "machine_name": "Hohner Rhythm-80K",
+    "release_year": 1980,
+    "url_path": "hohner-rhythm-80k/1",
+    "file": "Clave1.wav"
+  },
+  {
+    "machine_id": "hohner-rhythm-80k",
+    "machine_name": "Hohner Rhythm-80K",
+    "release_year": 1980,
+    "url_path": "hohner-rhythm-80k/1",
+    "file": "Clave2.wav"
+  },
+  {
+    "machine_id": "hohner-rhythm-80k",
+    "machine_name": "Hohner Rhythm-80K",
+    "release_year": 1980,
+    "url_path": "hohner-rhythm-80k/1",
+    "file": "Clave3.wav"
+  },
+  {
+    "machine_id": "mti-auto-orchestra-ao-1",
+    "machine_name": "MTI Auto Orchestra AO-1",
+    "release_year": 1980,
+    "url_path": "mti-auto-orchestra-ao-1/1",
+    "file": "Clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Clave [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Clave [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Clave [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Clave [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Clave [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Dry",
+    "file": "TR55 Clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Glitch & Distort",
+    "file": "TR55 Clave [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Glitch & Distort",
+    "file": "TR55 Clave [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Glitch & Distort",
+    "file": "TR55 Clave [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Slammed",
+    "file": "TR55 Clave [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Wet",
+    "file": "TR55 Clave [Close].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Wet",
+    "file": "TR55 Clave [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/3",
+    "file": "Clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Cass_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Cass_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Cass_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Cass_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Clean_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Clean_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Clean_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Clean_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat1_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat1_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat1_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat1_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat2_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat2_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat2_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Fat2_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape1_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape1_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape1_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape1_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape2_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape2_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape2_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_Clave_Tape2_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/1",
+    "file": "TR-808Clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808Clave-JD800.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/13",
+    "file": "Fm_Clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Percs",
+    "file": "Clave_808_PL.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_001.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_002.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_003.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_004.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_005.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_006_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_007_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_008_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_009_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_010_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_011_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_012_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_013_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_014_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_015_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_016_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_017_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Percussion",
+    "file": "dm02_808_clave_018_sp1200.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Clave_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Clave_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Clave_01_techVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Clave_02_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Clave_02_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808Clave_02_techVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_Clave_TL_01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/6/Roland TR-808 lofi set",
+    "file": "fm_clave.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/7",
+    "file": "claves.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/8",
+    "file": "Clave_TR-808.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Claves [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Claves [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Claves [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Claves [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Claves [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Dry",
+    "file": "TR808 Claves.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Claves [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Claves [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Claves [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Slammed",
+    "file": "TR808 Claves [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Wet",
+    "file": "TR808 Claves [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Claves [Bit 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Claves [Bit 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Claves [Bit 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Claves [Bit 4].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Claves [Bit 5].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Dry",
+    "file": "COMPU Claves.wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Claves [Dist 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Claves [Dist 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Claves [Dist 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Slammed",
+    "file": "COMPU Claves [Slam].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Claves [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Claves [Long].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/1",
+    "file": "Clav.wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/2",
+    "file": "WAT_CLAV.WAV"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/8bit Degraded [Mono]",
+    "file": "WTFD Claves [Bit 1].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/8bit Degraded [Mono]",
+    "file": "WTFD Claves [Bit 2].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/8bit Degraded [Mono]",
+    "file": "WTFD Claves [Bit 3].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/8bit Degraded [Mono]",
+    "file": "WTFD Claves [Bit 4].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/8bit Degraded [Mono]",
+    "file": "WTFD Claves [Bit 5].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Dry",
+    "file": "WTFD Claves.wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Glitch & Distort",
+    "file": "WTFD Claves [Dist 1].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Glitch & Distort",
+    "file": "WTFD Claves [Dist 2].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Glitch & Distort",
+    "file": "WTFD Claves [Dist 3].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Slammed",
+    "file": "WTFD Claves [Slam].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Wet",
+    "file": "WTFD Claves [Close].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/3/Wet",
+    "file": "WTFD Claves [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/3",
+    "file": "CLAVE915.WAV"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/3",
+    "file": "CLAVES.WAV"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Clave [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Clave [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Clave [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Clave [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Clave [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Dry",
+    "file": "CR1000 Clave.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Clave [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Clave [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Clave [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Slammed",
+    "file": "CR1000 Clave [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Clave [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Clave [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 1]",
+    "file": "CR8000Clave.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Clave [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Clave [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Clave [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Clave [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Clave [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Dry",
+    "file": "CR8000 Clave.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Clave [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Clave [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Clave [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Slammed",
+    "file": "CR8000 Clave [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Clave [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Clave [Long].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Hi [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Hi [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Hi [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Hi [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Hi [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Low [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Low [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Low [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Low [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Claves Low [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Dry",
+    "file": "RHY55 Claves Hi.wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Dry",
+    "file": "RHY55 Claves Low.wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Claves Hi [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Claves Hi [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Claves Hi [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Claves Low [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Claves Low [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Claves Low [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Slammed",
+    "file": "RHY55 Claves Hi [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Slammed",
+    "file": "RHY55 Claves Low [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Claves Hi [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Claves Hi [Long].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Claves Low [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Claves Low [Long].wav"
+  }
+]

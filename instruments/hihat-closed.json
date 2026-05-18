@@ -1,0 +1,6708 @@
+[
+  {
+    "machine_id": "bontempi-hf222",
+    "machine_name": "Bontempi HF222",
+    "release_year": 1978,
+    "url_path": "bontempi-hf222/1",
+    "file": "Hihat.wav"
+  },
+  {
+    "machine_id": "crb-rhythmboy-480",
+    "machine_name": "CRB RhythmBoy-480",
+    "release_year": 1978,
+    "url_path": "crb-rhythmboy-480/1",
+    "file": "Chh.wav"
+  },
+  {
+    "machine_id": "eko-musicbox-12",
+    "machine_name": "EKO MusicBox-12",
+    "release_year": 1978,
+    "url_path": "eko-musicbox-12/1",
+    "file": "HH1.wav"
+  },
+  {
+    "machine_id": "eko-musicbox-12",
+    "machine_name": "EKO MusicBox-12",
+    "release_year": 1978,
+    "url_path": "eko-musicbox-12/1",
+    "file": "HH2.wav"
+  },
+  {
+    "machine_id": "eko-musicbox-12",
+    "machine_name": "EKO MusicBox-12",
+    "release_year": 1978,
+    "url_path": "eko-musicbox-12/1",
+    "file": "HH3.wav"
+  },
+  {
+    "machine_id": "eko-musicbox-12",
+    "machine_name": "EKO MusicBox-12",
+    "release_year": 1978,
+    "url_path": "eko-musicbox-12/1",
+    "file": "HH4.wav"
+  },
+  {
+    "machine_id": "elka-x-1000",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "HHclose.wav"
+  },
+  {
+    "machine_id": "elka-x-1000",
+    "machine_name": "Elka X-1000",
+    "release_year": 1978,
+    "url_path": "elka-x-1000/1",
+    "file": "HHopen.wav"
+  },
+  {
+    "machine_id": "korg-ms-10",
+    "machine_name": "Korg MS-10",
+    "release_year": 1978,
+    "url_path": "korg-ms-10/1",
+    "file": "HHC.wav"
+  },
+  {
+    "machine_id": "multi-moog",
+    "machine_name": "Multi Moog",
+    "release_year": 1978,
+    "url_path": "multi-moog/1",
+    "file": "Completepunch Nothing Else.aiff"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hat_Bongo.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hat_Bongo2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hat_Closed.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hat_Rim.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hi Hat2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/10/Reverb Roland CR-78 Sample Pack_Hat",
+    "file": "Reverb Roland CR-78 Sample Pack_Hi Hat_Metal.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/3",
+    "file": "CR78ClHH-2.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/3",
+    "file": "CR78ClHH.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/3",
+    "file": "CR78HH.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/3",
+    "file": "CR78HH2.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/4",
+    "file": "78-HH1.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/4",
+    "file": "78-HH2.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/4",
+    "file": "78-HH3.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/4",
+    "file": "78-HH4.aif"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Hhclose1_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Hhclose2_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Hhopen1_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/5",
+    "file": "Hhopen2_CR-78.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/8bit Degraded [Mono]",
+    "file": "CR78 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Dry",
+    "file": "CR78 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Glitch & Distort",
+    "file": "CR78 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Slammed",
+    "file": "CR78 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/6/Wet",
+    "file": "CR78 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_Acc_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_Acc_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_Acc_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_Acc_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_C2A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_C2A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_C2A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_C2A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_T1A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_T1A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_T1A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_T1A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_X1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_X2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Hard_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_Acc_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_Acc_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_Acc_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_Acc_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_C2A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_C2A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_C2A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_C2A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_T1A_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_T1A_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_T1A_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_T1A_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_X1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/7",
+    "file": "CR78_HH_Soft_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_01_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_02_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_02_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_02_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_03_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_03_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_03_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_04_Handy.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_04_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-cr-78",
+    "machine_name": "Roland CR-78",
+    "release_year": 1978,
+    "url_path": "roland-cr-78/9/Vinyl_CR78",
+    "file": "VinylCR78_HH_04_TechVari.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHclose1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHclose2.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHclose3.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHclose4.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHopen1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHopen2.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHopen3.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/1",
+    "file": "HHpedal1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 3 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 3 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 3 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 3 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 3 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 4 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 4 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 4 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 4 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Closed Hi Hat 4 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Pedal Hi Hat 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Pedal Hi Hat 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Pedal Hi Hat 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Pedal Hi Hat 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Pedal Hi Hat 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Reversed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Reversed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Reversed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Reversed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/8bit Degraded [Mono]",
+    "file": "VSC Reversed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Closed Hi Hat 1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Closed Hi Hat 2.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Closed Hi Hat 3.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Closed Hi Hat 4.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Pedal Hi Hat 1.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Dry",
+    "file": "VSC Reversed Hi Hat.wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 3 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 3 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 3 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 4 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 4 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Closed Hi Hat 4 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Pedal Hi Hat 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Pedal Hi Hat 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Pedal Hi Hat 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Reversed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Reversed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Glitch & Distort",
+    "file": "VSC Reversed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Closed Hi Hat 1 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Closed Hi Hat 2 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Closed Hi Hat 3 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Closed Hi Hat 4 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Pedal Hi Hat 1 [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Slammed",
+    "file": "VSC Reversed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 1 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 1 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 2 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 2 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 3 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 3 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 4 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Closed Hi Hat 4 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Pedal Hi Hat 1 [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Pedal Hi Hat 1 [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Reversed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/2/Wet",
+    "file": "VSC Reversed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHCLOSE1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHCLOSE2.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHCLOSE3.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHCLOSE4.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHOPEN1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHOPEN2.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHOPEN3.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "HHPEDAL1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/3",
+    "file": "VIS_HH1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHCLOSE1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHCLOSE2.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHCLOSE3.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHCLOSE4.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHOPEN1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHOPEN2.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHOPEN3.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "HHPEDAL1.WAV"
+  },
+  {
+    "machine_id": "visco-space-drum",
+    "machine_name": "Visco - Space Drum",
+    "release_year": 1978,
+    "url_path": "visco-space-drum/6",
+    "file": "VIS_HH1.WAV"
+  },
+  {
+    "machine_id": "gem-drum-15",
+    "machine_name": "Gem Drum-15",
+    "release_year": 1979,
+    "url_path": "gem-drum-15/1",
+    "file": "HH1.wav"
+  },
+  {
+    "machine_id": "gem-drum-15",
+    "machine_name": "Gem Drum-15",
+    "release_year": 1979,
+    "url_path": "gem-drum-15/1",
+    "file": "HH2.wav"
+  },
+  {
+    "machine_id": "gem-drum-15",
+    "machine_name": "Gem Drum-15",
+    "release_year": 1979,
+    "url_path": "gem-drum-15/1",
+    "file": "HH3.wav"
+  },
+  {
+    "machine_id": "gem-drum-15",
+    "machine_name": "Gem Drum-15",
+    "release_year": 1979,
+    "url_path": "gem-drum-15/1",
+    "file": "HH4.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hh-1.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hh-2.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hh-3.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hh-4.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hh-5.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hh-6.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hho1.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hho2.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hho3.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/1",
+    "file": "ha64-hho4.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/8bit Degraded [Mono]",
+    "file": "V64 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Dry",
+    "file": "V64 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Glitch & Distort",
+    "file": "V64 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Slammed",
+    "file": "V64 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Wet",
+    "file": "V64 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/2/Wet",
+    "file": "V64 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HH 1.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HH 2.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HH 3.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HH 4.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HH 5.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HH 6.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HHO1.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HHO2.wav"
+  },
+  {
+    "machine_id": "hammond-autovari-64",
+    "machine_name": "Hammond AutoVari-64",
+    "release_year": 1979,
+    "url_path": "hammond-autovari-64/3",
+    "file": "HHO4.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/8bit Degraded [Mono]",
+    "file": "KR55 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Dry",
+    "file": "KR55 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Glitch & Distort",
+    "file": "KR55 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Slammed",
+    "file": "KR55 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Wet",
+    "file": "KR55 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/2/Wet",
+    "file": "KR55 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh1.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh2.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh3.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh4.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh5.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh6.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh7.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/4",
+    "file": "55.hh8.wav"
+  },
+  {
+    "machine_id": "korg-kr-55",
+    "machine_name": "Korg KR-55",
+    "release_year": 1979,
+    "url_path": "korg-kr-55/5",
+    "file": "Hat.wav"
+  },
+  {
+    "machine_id": "korg-kr-mini",
+    "machine_name": "Korg KR-Mini",
+    "release_year": 1979,
+    "url_path": "korg-kr-mini/1",
+    "file": "Hihat Closed.wav"
+  },
+  {
+    "machine_id": "korg-kr-mini",
+    "machine_name": "Korg KR-Mini",
+    "release_year": 1979,
+    "url_path": "korg-kr-mini/1",
+    "file": "Hihat Opened.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh1.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh10.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh2.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh3.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh4.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh5.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh6.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh7.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh8.wav"
+  },
+  {
+    "machine_id": "new-england-digital-synclavier",
+    "machine_name": "New England Digital Synclavier",
+    "release_year": 1979,
+    "url_path": "new-england-digital-synclavier/1",
+    "file": "Hh9.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/2",
+    "file": "55CHH.WAV"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/8bit Degraded [Mono]",
+    "file": "DR55 Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/8bit Degraded [Mono]",
+    "file": "DR55 Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/8bit Degraded [Mono]",
+    "file": "DR55 Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/8bit Degraded [Mono]",
+    "file": "DR55 Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/8bit Degraded [Mono]",
+    "file": "DR55 Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Dry",
+    "file": "DR55 Hat.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Glitch & Distort",
+    "file": "DR55 Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Glitch & Distort",
+    "file": "DR55 Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Glitch & Distort",
+    "file": "DR55 Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Slammed",
+    "file": "DR55 Hat [Slam].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Wet",
+    "file": "DR55 Hat [Close].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/5/Wet",
+    "file": "DR55 Hat [Long].wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_C2A_R1.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_C2A_R2.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_C2A_R3.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_C2A_R4.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_T1A_R1.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_T1A_R2.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_T1A_R3.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_T1A_R4.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/6",
+    "file": "DR55_HH_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/7",
+    "file": "Chh.wav"
+  },
+  {
+    "machine_id": "boss-dr-55",
+    "machine_name": "Boss DR-55",
+    "release_year": 1980,
+    "url_path": "boss-dr-55/7",
+    "file": "Hat.wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/1",
+    "file": "HiHat1.wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/8bit Degraded [Mono]",
+    "file": "VL1 Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/8bit Degraded [Mono]",
+    "file": "VL1 Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/8bit Degraded [Mono]",
+    "file": "VL1 Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/8bit Degraded [Mono]",
+    "file": "VL1 Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/8bit Degraded [Mono]",
+    "file": "VL1 Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Dry",
+    "file": "VL1 Hi Hat.wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Glitch & Distort",
+    "file": "VL1 Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Glitch & Distort",
+    "file": "VL1 Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Glitch & Distort",
+    "file": "VL1 Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Slammed",
+    "file": "VL1 Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Wet",
+    "file": "VL1 Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "casio-vl-1",
+    "machine_name": "Casio VL-1",
+    "release_year": 1980,
+    "url_path": "casio-vl-1/3/Wet",
+    "file": "VL1 Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "chaser-computer-drum-pr-80",
+    "machine_name": "Chaser Computer Drum PR-80",
+    "release_year": 1980,
+    "url_path": "chaser-computer-drum-pr-80/1",
+    "file": "Chh.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-15",
+    "machine_name": "Electro Harmonix DRM-15",
+    "release_year": 1980,
+    "url_path": "electro-harmonix-drm-15/1",
+    "file": "HH_1.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-15",
+    "machine_name": "Electro Harmonix DRM-15",
+    "release_year": 1980,
+    "url_path": "electro-harmonix-drm-15/1",
+    "file": "HH_2.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-15",
+    "machine_name": "Electro Harmonix DRM-15",
+    "release_year": 1980,
+    "url_path": "electro-harmonix-drm-15/1",
+    "file": "HH_3.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-15",
+    "machine_name": "Electro Harmonix DRM-15",
+    "release_year": 1980,
+    "url_path": "electro-harmonix-drm-15/1",
+    "file": "HH_4.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-15",
+    "machine_name": "Electro Harmonix DRM-15",
+    "release_year": 1980,
+    "url_path": "electro-harmonix-drm-15/1",
+    "file": "HH_5.wav"
+  },
+  {
+    "machine_id": "elka-drumstar-80",
+    "machine_name": "Elka Drumstar-80",
+    "release_year": 1980,
+    "url_path": "elka-drumstar-80/1",
+    "file": "ClosedHat.wav"
+  },
+  {
+    "machine_id": "hohner-rhythm-80k",
+    "machine_name": "Hohner Rhythm-80K",
+    "release_year": 1980,
+    "url_path": "hohner-rhythm-80k/1",
+    "file": "Hihat1.wav"
+  },
+  {
+    "machine_id": "hohner-rhythm-80k",
+    "machine_name": "Hohner Rhythm-80K",
+    "release_year": 1980,
+    "url_path": "hohner-rhythm-80k/1",
+    "file": "Hihat2.wav"
+  },
+  {
+    "machine_id": "hohner-rhythm-80k",
+    "machine_name": "Hohner Rhythm-80K",
+    "release_year": 1980,
+    "url_path": "hohner-rhythm-80k/1",
+    "file": "Hihat3.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/1",
+    "file": "Chh.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/2",
+    "file": "chh.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Hi Hat Pedal [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Hi Hat Pedal [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Hi Hat Pedal [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Hi Hat Pedal [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Hi Hat Pedal [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Dry",
+    "file": "DRUM1 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Dry",
+    "file": "DRUM1 Hi Hat Pedal.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Hi Hat Pedal [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Hi Hat Pedal [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Hi Hat Pedal [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Slammed",
+    "file": "DRUM1 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Slammed",
+    "file": "DRUM1 Hi Hat Pedal [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Hi Hat Pedal [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Hi Hat Pedal [Long].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_HH_C2A.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_HH_T1A.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/4",
+    "file": "LM1_HH_aOrig.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Dry",
+    "file": "LM1 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Slammed",
+    "file": "LM1 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "monacor-rhythmical-choice",
+    "machine_name": "Monacor Rhythmical Choice",
+    "release_year": 1980,
+    "url_path": "monacor-rhythmical-choice/1",
+    "file": "Monacor HH1.wav"
+  },
+  {
+    "machine_id": "monacor-rhythmical-choice",
+    "machine_name": "Monacor Rhythmical Choice",
+    "release_year": 1980,
+    "url_path": "monacor-rhythmical-choice/1",
+    "file": "Monacor HH2.wav"
+  },
+  {
+    "machine_id": "mti-auto-orchestra-ao-1",
+    "machine_name": "MTI Auto Orchestra AO-1",
+    "release_year": 1980,
+    "url_path": "mti-auto-orchestra-ao-1/1",
+    "file": "HH.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/1",
+    "file": "MXR Hat_closed.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/8bit Degraded [Mono]",
+    "file": "MXR Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Dry",
+    "file": "MXR Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Glitch & Distort",
+    "file": "MXR Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Slammed",
+    "file": "MXR Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Wet",
+    "file": "MXR Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/2/Wet",
+    "file": "MXR Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_HH_A_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_HH_A_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_HH_A_aOrig.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_HH_B_C2A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_HH_B_T1A.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/3",
+    "file": "MRX185_HH_B_aOrig.wav"
+  },
+  {
+    "machine_id": "mxr-185",
+    "machine_name": "MXR 185",
+    "release_year": 1980,
+    "url_path": "mxr-185/4",
+    "file": "Hat_Closed.wav"
+  },
+  {
+    "machine_id": "roland-cr-80",
+    "machine_name": "Roland CR-80",
+    "release_year": 1980,
+    "url_path": "roland-cr-80/1",
+    "file": "Ahh.wav"
+  },
+  {
+    "machine_id": "roland-cr-80",
+    "machine_name": "Roland CR-80",
+    "release_year": 1980,
+    "url_path": "roland-cr-80/1",
+    "file": "Chh.wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/8bit Degraded [Mono]",
+    "file": "DR55 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/8bit Degraded [Mono]",
+    "file": "DR55 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/8bit Degraded [Mono]",
+    "file": "DR55 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/8bit Degraded [Mono]",
+    "file": "DR55 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/8bit Degraded [Mono]",
+    "file": "DR55 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Dry",
+    "file": "DR55 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Glitch & Distort",
+    "file": "DR55 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Glitch & Distort",
+    "file": "DR55 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Glitch & Distort",
+    "file": "DR55 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Slammed",
+    "file": "DR55 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Wet",
+    "file": "DR55 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-dr-55",
+    "machine_name": "Roland DR-55",
+    "release_year": 1980,
+    "url_path": "roland-dr-55/1/Wet",
+    "file": "DR55 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/8bit Degraded [Mono]",
+    "file": "TR55 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Dry",
+    "file": "TR55 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Glitch & Distort",
+    "file": "TR55 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Glitch & Distort",
+    "file": "TR55 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Glitch & Distort",
+    "file": "TR55 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Slammed",
+    "file": "TR55 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Wet",
+    "file": "TR55 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/2/Wet",
+    "file": "TR55 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/3",
+    "file": "HH Cl.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R5.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R6.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R7.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Cass_R8.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R5.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R6.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R7.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Clean_R8.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R5.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R6.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R7.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat1_R8.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R5.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R6.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R7.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Fat2_R8.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R1.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R2.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R3.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R4.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R5.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R6.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R7.wav"
+  },
+  {
+    "machine_id": "roland-tr-55",
+    "machine_name": "Roland TR-55",
+    "release_year": 1980,
+    "url_path": "roland-tr-55/4",
+    "file": "TR55_HH_Tape_R8.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808HH-JD800.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808HH-Kult_C2A_ST.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808HH-Kult_T1A.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/10",
+    "file": "808HH-Kult_aOrig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_C01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_C02.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_C03.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_C04.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_C05.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_O01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_O02.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Hat_O03.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/12",
+    "file": "CH.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/13",
+    "file": "Clhh.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v1.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v10.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v11.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v12.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v13.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v14.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v15.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v16.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v17.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v18.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v20.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v21.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v22.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v23.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v24.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v25.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v26.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v27.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v28.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v29.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v3.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v30.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v31.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v32.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v33.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v34.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v35.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v36.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v4.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v5.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v6.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v7.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v8.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hat Multi",
+    "file": "Hi_Hat_Multi_PL_v9.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hats",
+    "file": "Closed_Hi_Hat_808_FX_PL.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hats",
+    "file": "Closed_Hi_Hat_808_PL.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hats",
+    "file": "Closed_Hi_Hat_808_PL_2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hats",
+    "file": "Closed_Hi_Hat_808_PL_3.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Hi Hats",
+    "file": "Closed_Hi_Hat_808_PL_4.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_001.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_002.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_003.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_004.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_005.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_006.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_007.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_008.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_009.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/15/Hats & Cymbals",
+    "file": "dm02_808_closedhat_010.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_01_techVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_02_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_02_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_02_techVari..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_03_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_03_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_03_techVari..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_04_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_04_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_04_techVari..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_05_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_05_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_05_techVari..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808HH_06_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_02.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_03.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_04.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_05.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_06.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_07.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_08.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_09.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/16/Vinyl_808",
+    "file": "Vinyl808_hh_TL_10.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/2",
+    "file": "TR808HH0.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/2",
+    "file": "TR808HH1.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/2",
+    "file": "TR808HH2.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/2",
+    "file": "TR808HH3.WAV"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh01.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh02.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh03.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh04.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh05.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh06.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh07.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/3",
+    "file": "808hh08.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_X..wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_X2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_X3.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808HH_Z_Rev.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH1_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH1_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH1_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH1_X.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH1_X2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH1_X3.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH2_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH2_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH2_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH2_X.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH2_X2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH2_X3.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_Orig.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_Tape.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_TapeSat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_X.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_X2.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_X3.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/5/The Tape 808 Sample Pack/HiHat",
+    "file": "808OHH3_Z_Rev.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/6/Roland TR-808 lofi set",
+    "file": "clhh.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/7",
+    "file": "cl_hihat.aif"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/8",
+    "file": "Hat_closed_TR-808.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/8",
+    "file": "hat_medium_TR-808.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/8bit Degraded [Mono]",
+    "file": "TR808 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Dry",
+    "file": "TR808 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Glitch & Distort",
+    "file": "TR808 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Slammed",
+    "file": "TR808 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/9/Wet",
+    "file": "TR808 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/8bit Degraded [Mono]",
+    "file": "COMPU Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Dry",
+    "file": "COMPU Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Glitch & Distort",
+    "file": "COMPU Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Slammed",
+    "file": "COMPU Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "solton-programmer-24",
+    "machine_name": "Solton Programmer-24",
+    "release_year": 1980,
+    "url_path": "solton-programmer-24/1/Wet",
+    "file": "COMPU Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/1",
+    "file": "HH_2.wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/1",
+    "file": "HH_3.wav"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/2",
+    "file": "WAT_HH2.WAV"
+  },
+  {
+    "machine_id": "watford-electronics-rhythm-generator",
+    "machine_name": "Watford Electronics Rhythm-Generator",
+    "release_year": 1980,
+    "url_path": "watford-electronics-rhythm-generator/2",
+    "file": "WAT_HH3.WAV"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/1",
+    "file": "HH_c.wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/1",
+    "file": "HH_c_Soft.wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/1",
+    "file": "HH_o.wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/1",
+    "file": "HH_o_Soft.wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat Soft [Bit 1].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat Soft [Bit 2].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat Soft [Bit 3].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat Soft [Bit 4].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat Soft [Bit 5].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/8bit Degraded [Mono]",
+    "file": "MT18 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Dry",
+    "file": "MT18 Closed Hi Hat Soft.wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Dry",
+    "file": "MT18 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Glitch & Distort",
+    "file": "MT18 Closed Hi Hat Soft [Dist 1].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Glitch & Distort",
+    "file": "MT18 Closed Hi Hat Soft [Dist 2].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Glitch & Distort",
+    "file": "MT18 Closed Hi Hat Soft [Dist 3].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Glitch & Distort",
+    "file": "MT18 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Glitch & Distort",
+    "file": "MT18 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Glitch & Distort",
+    "file": "MT18 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Slammed",
+    "file": "MT18 Closed Hi Hat Soft [Slam].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Slammed",
+    "file": "MT18 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Wet",
+    "file": "MT18 Closed Hi Hat Soft [Close].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Wet",
+    "file": "MT18 Closed Hi Hat Soft [Long].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Wet",
+    "file": "MT18 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "casio-mt-18",
+    "machine_name": "Casio MT-18",
+    "release_year": 1981,
+    "url_path": "casio-mt-18/2/Wet",
+    "file": "MT18 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/1",
+    "file": "HH Cl.wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-hh1.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-hh2.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-hh3.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-hh4.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-hh5.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/2",
+    "file": "pt30-hh6.aif"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/8bit Degraded [Mono]",
+    "file": "PT30 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Dry",
+    "file": "PT30 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Glitch & Distort",
+    "file": "PT30 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Glitch & Distort",
+    "file": "PT30 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Glitch & Distort",
+    "file": "PT30 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Slammed",
+    "file": "PT30 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Wet",
+    "file": "PT30 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "casio-pt-30",
+    "machine_name": "Casio PT-30",
+    "release_year": 1981,
+    "url_path": "casio-pt-30/3/Wet",
+    "file": "PT30 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH X.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH1.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH2.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH3.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH4.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH5.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH6.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH7.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH8.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/1",
+    "file": "HH9.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/8bit Degraded [Mono]",
+    "file": "DRM16 Closed Hi Hat 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Dry",
+    "file": "DRM16 Closed Hi Hat 1.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Dry",
+    "file": "DRM16 Closed Hi Hat 2.wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Closed Hi Hat 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Closed Hi Hat 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Closed Hi Hat 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Closed Hi Hat 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Closed Hi Hat 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Glitch & Distort",
+    "file": "DRM16 Closed Hi Hat 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Slammed",
+    "file": "DRM16 Closed Hi Hat 1 [Slam].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Slammed",
+    "file": "DRM16 Closed Hi Hat 2 [Slam].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Wet",
+    "file": "DRM16 Closed Hi Hat 1 [Close].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Wet",
+    "file": "DRM16 Closed Hi Hat 1 [Long].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Wet",
+    "file": "DRM16 Closed Hi Hat 2 [Close].wav"
+  },
+  {
+    "machine_id": "electro-harmonix-drm-16",
+    "machine_name": "Electro Harmonix DRM-16",
+    "release_year": 1981,
+    "url_path": "electro-harmonix-drm-16/2/Wet",
+    "file": "DRM16 Closed Hi Hat 2 [Long].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/1",
+    "file": "KPRCLHH.WAV"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/1",
+    "file": "KPROPHH.WAV"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/8bit Degraded [Mono]",
+    "file": "KPR77 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Dry",
+    "file": "KPR77 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Glitch & Distort",
+    "file": "KPR77 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Glitch & Distort",
+    "file": "KPR77 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Glitch & Distort",
+    "file": "KPR77 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Slammed",
+    "file": "KPR77 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Wet",
+    "file": "KPR77 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/2/Wet",
+    "file": "KPR77 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/3",
+    "file": "KPRCLHH.aif"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/3",
+    "file": "KPROPHH.aif"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_AC_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_AC_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_AC_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_AC_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_C2A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_C2A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_C2A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_C2A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_T1A_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_T1A_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_T1A_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_T1A_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_X.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_aOrig_R1.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_aOrig_R2.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_aOrig_R3.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/5",
+    "file": "KPR77_HH_aOrig_R4.wav"
+  },
+  {
+    "machine_id": "korg-kpr-77",
+    "machine_name": "Korg KPR-77",
+    "release_year": 1981,
+    "url_path": "korg-kpr-77/6",
+    "file": "Clhh.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "Hhclose1_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "Hhopen1_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "hi hat 2_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/1",
+    "file": "hi hat_Oberheim_DMX.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Closed Hi Hat 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Closed Hi Hat 1.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Closed Hi Hat 2.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Closed Hi Hat 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Closed Hi Hat 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Closed Hi Hat 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Closed Hi Hat 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Closed Hi Hat 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Closed Hi Hat 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Closed Hi Hat 1 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Closed Hi Hat 2 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Closed Hi Hat 1 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Closed Hi Hat 1 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Closed Hi Hat 2 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Closed Hi Hat 2 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/3",
+    "file": "HAT1A.WAV"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/4",
+    "file": "Hat_C.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/4",
+    "file": "Hat_O.wav"
+  },
+  {
+    "machine_id": "pearl-drum-x",
+    "machine_name": "Pearl Drum-X",
+    "release_year": 1981,
+    "url_path": "pearl-drum-x/1",
+    "file": "Hat.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Dry",
+    "file": "CR1000 Closed Hi Hat 2.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Dry",
+    "file": "CR1000 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Closed Hi Hat 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Closed Hi Hat 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Closed Hi Hat 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Slammed",
+    "file": "CR1000 Closed Hi Hat 2 [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Slammed",
+    "file": "CR1000 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Closed Hi Hat 2 [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Closed Hi Hat 2 [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 2]",
+    "file": "CROHH.WAV"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-02.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-03.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-04.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-05.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-06.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-07.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-08.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 4]",
+    "file": "8000hh-09.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 5]",
+    "file": "hi hat_Roland_CR-8000.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/8bit Degraded [Mono]",
+    "file": "CR8000 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Dry",
+    "file": "CR8000 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Glitch & Distort",
+    "file": "CR8000 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Slammed",
+    "file": "CR8000 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-8000",
+    "machine_name": "Roland CR-8000",
+    "release_year": 1981,
+    "url_path": "roland-cr-8000/[Kit 6]/Wet",
+    "file": "CR8000 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/1",
+    "file": "HH Cl.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/1",
+    "file": "HH.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Dry",
+    "file": "PB300 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Slammed",
+    "file": "PB300 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Wet",
+    "file": "PB300 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Wet",
+    "file": "PB300 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH2_Tape_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH2_Tape_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH2_Tape_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH2_Tape_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH2_Tape_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH2_Tape_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Cass_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Clean_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Fat2_R8.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R1.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R2.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R3.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R4.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R5.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R6.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R7.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/3",
+    "file": "PB300_HH_Tape_R8.wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/8bit Degraded [Mono]",
+    "file": "RHY33 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Dry",
+    "file": "RHY33 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Glitch & Distort",
+    "file": "RHY33 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Slammed",
+    "file": "RHY33 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Wet",
+    "file": "RHY33 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-33",
+    "machine_name": "Roland RHY-33",
+    "release_year": 1981,
+    "url_path": "roland-rhy-33/1/Wet",
+    "file": "RHY33 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/8bit Degraded [Mono]",
+    "file": "RHY55 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Dry",
+    "file": "RHY55 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Glitch & Distort",
+    "file": "RHY55 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Slammed",
+    "file": "RHY55 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-rhy-55",
+    "machine_name": "Roland RHY-55",
+    "release_year": 1981,
+    "url_path": "roland-rhy-55/1/Wet",
+    "file": "RHY55 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/4",
+    "file": "HH_Close_2Acc_TR-606.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/4",
+    "file": "HH_Close_TR-606.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Closed Hi Hat [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Closed Hi Hat [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Closed Hi Hat [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Closed Hi Hat [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/8bit Degraded [Mono]",
+    "file": "TR606 Closed Hi Hat [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Dry",
+    "file": "TR606 Closed Hi Hat.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Glitch & Distort",
+    "file": "TR606 Closed Hi Hat [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Glitch & Distort",
+    "file": "TR606 Closed Hi Hat [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Glitch & Distort",
+    "file": "TR606 Closed Hi Hat [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Slammed",
+    "file": "TR606 Closed Hi Hat [Slam].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Wet",
+    "file": "TR606 Closed Hi Hat [Close].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/5/Wet",
+    "file": "TR606 Closed Hi Hat [Long].wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_C01.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_C02.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_C03.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_C04.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_C05.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_C_OD.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_O01.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_O02.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_O03.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_O04.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_O05.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_O_OD.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_P01.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_P02.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_P03.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_P04.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_P05.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/6",
+    "file": "Hat_P_OD.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_HH_01_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_HH_01_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_HH_01_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_HH_02_Handy.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_HH_02_PJPJ.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/7/Vinyl_606",
+    "file": "Vinyl606_HH_02_TechVari.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Accent1.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Accent2.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Accent3.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Closed1.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Closed2.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Closed3.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Open1.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Open2.wav"
+  },
+  {
+    "machine_id": "roland-tr-606",
+    "machine_name": "Roland TR-606",
+    "release_year": 1981,
+    "url_path": "roland-tr-606/9",
+    "file": "Reverb Roland TR-606 Drumatix_Hat Open3.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_close1.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_close2.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_close3.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_open1.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_open2.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_pedal1.wav"
+  },
+  {
+    "machine_id": "simmons-sds-5",
+    "machine_name": "Simmons SDS-5",
+    "release_year": 1981,
+    "url_path": "simmons-sds-5/1",
+    "file": "HH_pedal2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/1",
+    "file": "chihat_YAMAHA_MR10.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/8bit Degraded [Mono]",
+    "file": "MR10 Closed Hi Hat 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Dry",
+    "file": "MR10 Closed Hi Hat 1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Dry",
+    "file": "MR10 Closed Hi Hat 2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Closed Hi Hat 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Closed Hi Hat 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Closed Hi Hat 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Closed Hi Hat 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Closed Hi Hat 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Glitch & Distort",
+    "file": "MR10 Closed Hi Hat 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Slammed",
+    "file": "MR10 Closed Hi Hat 1 [Slam].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Slammed",
+    "file": "MR10 Closed Hi Hat 2 [Slam].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Closed Hi Hat 1 [Close].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Closed Hi Hat 1 [Long].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Closed Hi Hat 2 [Close].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/2/Wet",
+    "file": "MR10 Closed Hi Hat 2 [Long].wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/3",
+    "file": "hhcl.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_C2A-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_C2A-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_T1A-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_T1A-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_X_C2A-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_X_C2A-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_X_T1A-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_X_T1A-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_X_aOrig-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_X_aOrig-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_aOrig-R1.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/4",
+    "file": "MR10_HH_aOrig-R2.wav"
+  },
+  {
+    "machine_id": "yamaha-mr-10",
+    "machine_name": "Yamaha MR-10",
+    "release_year": 1981,
+    "url_path": "yamaha-mr-10/5",
+    "file": "March.wav"
+  },
+  {
+    "machine_id": "yamaha-ps-55",
+    "machine_name": "Yamaha PS-55",
+    "release_year": 1981,
+    "url_path": "yamaha-ps-55/1",
+    "file": "Pedal High Hat.wav"
+  }
+]

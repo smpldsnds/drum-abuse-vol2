@@ -1,0 +1,55 @@
+{
+  "id": "chaser-computer-drum-pr-80",
+  "name": "Chaser Computer Drum PR-80",
+  "manufacturer": "Chaser",
+  "collection": "Japan",
+  "country": null,
+  "images": [
+    "Chaser Computer Drum PR-80.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "very_rare"
+  ],
+  "notes": "Rare vintage drum machine; very rare",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Rim",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 4,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "chaser-computer-drum-pr-80/1",
+      "num_samples": 4,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "BD.wav",
+        "Chh.wav",
+        "Rim.wav",
+        "SD.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Rim",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 48076
+}

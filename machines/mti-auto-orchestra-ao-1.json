@@ -1,0 +1,73 @@
+{
+  "id": "mti-auto-orchestra-ao-1",
+  "name": "MTI Auto Orchestra AO-1",
+  "manufacturer": "MTI",
+  "collection": "Usa_Uk",
+  "country": null,
+  "images": [
+    "MTI Auto Orchestra AO-1.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": true,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare"
+  ],
+  "notes": "Vintage home rhythm unit; rare",
+  "instruments": [
+    "Bongo",
+    "Clave",
+    "Conga",
+    "Cowbell",
+    "Cymbal",
+    "Hi-Hat Closed",
+    "Kick",
+    "Snare"
+  ],
+  "num_sets": 1,
+  "num_samples": 9,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "mti-auto-orchestra-ao-1/1",
+      "num_samples": 9,
+      "instruments": [
+        "Bongo",
+        "Clave",
+        "Conga",
+        "Cowbell",
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ],
+      "samples": [
+        "Bongo.wav",
+        "Clave.wav",
+        "Conga.wav",
+        "Cow.wav",
+        "Cymb1.wav",
+        "Cymb2.wav",
+        "HH.wav",
+        "Kick.wav",
+        "Snare.wav"
+      ],
+      "sample_instruments": [
+        "Bongo",
+        "Clave",
+        "Conga",
+        "Cowbell",
+        "Cymbal",
+        "Cymbal",
+        "Hi-Hat Closed",
+        "Kick",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 174740
+}

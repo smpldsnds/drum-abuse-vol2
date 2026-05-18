@@ -1,0 +1,83 @@
+{
+  "id": "electro-harmonix-spacedrum",
+  "name": "Electro Harmonix Spacedrum",
+  "manufacturer": "Electro Harmonix",
+  "collection": "Usa_Uk",
+  "country": null,
+  "images": [
+    "Electro Harmonix Spacedrum.jpg"
+  ],
+  "release_year": 1978,
+  "release_year_approx": true,
+  "discontinued_year": 1982,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "very_rare"
+  ],
+  "notes": "Vintage analog drum synth; very rare",
+  "instruments": [
+    "Perc"
+  ],
+  "num_sets": 1,
+  "num_samples": 21,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "electro-harmonix-spacedrum/1",
+      "num_samples": 21,
+      "instruments": [
+        "Perc"
+      ],
+      "samples": [
+        "Drum01.wav",
+        "Drum02.wav",
+        "Drum03.wav",
+        "Drum04.wav",
+        "Drum05.wav",
+        "Drum06.wav",
+        "Drum07.wav",
+        "Drum08.wav",
+        "Drum09.wav",
+        "Drum10.wav",
+        "Drum11.wav",
+        "Drum12.wav",
+        "Drum13.wav",
+        "Drum14.wav",
+        "Drum15.wav",
+        "Drum16.wav",
+        "Drum17.wav",
+        "Drum18.wav",
+        "Drum19.wav",
+        "Drum20.wav",
+        "Drum21.wav"
+      ],
+      "sample_instruments": [
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc",
+        "Perc"
+      ]
+    }
+  ],
+  "total_bytes": 7302320
+}

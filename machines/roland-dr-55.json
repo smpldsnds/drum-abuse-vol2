@@ -1,0 +1,207 @@
+{
+  "id": "roland-dr-55",
+  "name": "Roland DR-55",
+  "manufacturer": "Roland",
+  "collection": "Roland",
+  "country": null,
+  "images": [
+    "Roland DR-55.jpg"
+  ],
+  "release_year": 1980,
+  "release_year_approx": false,
+  "discontinued_year": 1984,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "collectible"
+  ],
+  "notes": "(see Boss DR-55) vintage analog drum machine; collectible",
+  "instruments": [
+    "Hi-Hat Closed",
+    "Kick",
+    "Rim",
+    "Snare"
+  ],
+  "num_sets": 5,
+  "num_samples": 48,
+  "sample_sets": [
+    {
+      "path": "1/8bit Degraded [Mono]",
+      "set": "1",
+      "url_path": "roland-dr-55/1/8bit Degraded [Mono]",
+      "num_samples": 20,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "DR55 Bassdrum [Bit 1].wav",
+        "DR55 Bassdrum [Bit 2].wav",
+        "DR55 Bassdrum [Bit 3].wav",
+        "DR55 Bassdrum [Bit 4].wav",
+        "DR55 Bassdrum [Bit 5].wav",
+        "DR55 Closed Hi Hat [Bit 1].wav",
+        "DR55 Closed Hi Hat [Bit 2].wav",
+        "DR55 Closed Hi Hat [Bit 3].wav",
+        "DR55 Closed Hi Hat [Bit 4].wav",
+        "DR55 Closed Hi Hat [Bit 5].wav",
+        "DR55 Rim [Bit 1].wav",
+        "DR55 Rim [Bit 2].wav",
+        "DR55 Rim [Bit 3].wav",
+        "DR55 Rim [Bit 4].wav",
+        "DR55 Rim [Bit 5].wav",
+        "DR55 Snare [Bit 1].wav",
+        "DR55 Snare [Bit 2].wav",
+        "DR55 Snare [Bit 3].wav",
+        "DR55 Snare [Bit 4].wav",
+        "DR55 Snare [Bit 5].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Rim",
+        "Rim",
+        "Rim",
+        "Rim",
+        "Rim",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "1/Dry",
+      "set": "1",
+      "url_path": "roland-dr-55/1/Dry",
+      "num_samples": 4,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "DR55 Bassdrum.wav",
+        "DR55 Closed Hi Hat.wav",
+        "DR55 Rim.wav",
+        "DR55 Snare.wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Rim",
+        "Snare"
+      ]
+    },
+    {
+      "path": "1/Glitch & Distort",
+      "set": "1",
+      "url_path": "roland-dr-55/1/Glitch & Distort",
+      "num_samples": 12,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "DR55 Bassdrum [Dist 1].wav",
+        "DR55 Bassdrum [Dist 2].wav",
+        "DR55 Bassdrum [Dist 3].wav",
+        "DR55 Closed Hi Hat [Dist 1].wav",
+        "DR55 Closed Hi Hat [Dist 2].wav",
+        "DR55 Closed Hi Hat [Dist 3].wav",
+        "DR55 Rim [Dist 1].wav",
+        "DR55 Rim [Dist 2].wav",
+        "DR55 Rim [Dist 3].wav",
+        "DR55 Snare [Dist 1].wav",
+        "DR55 Snare [Dist 2].wav",
+        "DR55 Snare [Dist 3].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Rim",
+        "Rim",
+        "Rim",
+        "Snare",
+        "Snare",
+        "Snare"
+      ]
+    },
+    {
+      "path": "1/Slammed",
+      "set": "1",
+      "url_path": "roland-dr-55/1/Slammed",
+      "num_samples": 4,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "DR55 Bassdrum [Slam].wav",
+        "DR55 Closed Hi Hat [Slam].wav",
+        "DR55 Rim [Slam].wav",
+        "DR55 Snare [Slam].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Hi-Hat Closed",
+        "Rim",
+        "Snare"
+      ]
+    },
+    {
+      "path": "1/Wet",
+      "set": "1",
+      "url_path": "roland-dr-55/1/Wet",
+      "num_samples": 8,
+      "instruments": [
+        "Hi-Hat Closed",
+        "Kick",
+        "Rim",
+        "Snare"
+      ],
+      "samples": [
+        "DR55 Bassdrum [Close].wav",
+        "DR55 Bassdrum [Long].wav",
+        "DR55 Closed Hi Hat [Close].wav",
+        "DR55 Closed Hi Hat [Long].wav",
+        "DR55 Rim [Close].wav",
+        "DR55 Rim [Long].wav",
+        "DR55 Snare [Close].wav",
+        "DR55 Snare [Long].wav"
+      ],
+      "sample_instruments": [
+        "Kick",
+        "Kick",
+        "Hi-Hat Closed",
+        "Hi-Hat Closed",
+        "Rim",
+        "Rim",
+        "Snare",
+        "Snare"
+      ]
+    }
+  ],
+  "total_bytes": 2552948
+}

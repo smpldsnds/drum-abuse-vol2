@@ -1,0 +1,68 @@
+{
+  "id": "yamaha-cs-40m",
+  "name": "Yamaha CS-40M",
+  "manufacturer": "Yamaha",
+  "collection": "Yamaha",
+  "country": null,
+  "images": [
+    "Yamaha CS-40M.jpg"
+  ],
+  "release_year": 1979,
+  "release_year_approx": false,
+  "discontinued_year": 1982,
+  "discontinued_year_approx": true,
+  "current_production": false,
+  "tags": [
+    "vintage",
+    "rare",
+    "collectible"
+  ],
+  "notes": "Vintage analog polysynth; rare, collectible",
+  "instruments": [
+    "Bell",
+    "Cymbal",
+    "Kick",
+    "Snare",
+    "Tom"
+  ],
+  "num_sets": 1,
+  "num_samples": 9,
+  "sample_sets": [
+    {
+      "path": "1",
+      "set": "1",
+      "url_path": "yamaha-cs-40m/1",
+      "num_samples": 9,
+      "instruments": [
+        "Bell",
+        "Cymbal",
+        "Kick",
+        "Snare",
+        "Tom"
+      ],
+      "samples": [
+        "Bell.wav",
+        "Cymbal 1.wav",
+        "Cymbal 2.wav",
+        "Kick.wav",
+        "Klank.wav",
+        "Snare 1.wav",
+        "Snare 2.wav",
+        "Snare 3.wav",
+        "Tom.wav"
+      ],
+      "sample_instruments": [
+        "Bell",
+        "Cymbal",
+        "Cymbal",
+        "Kick",
+        "",
+        "Snare",
+        "Snare",
+        "Snare",
+        "Tom"
+      ]
+    }
+  ],
+  "total_bytes": 690088
+}

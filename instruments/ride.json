@@ -1,0 +1,625 @@
+[
+  {
+    "machine_id": "crb-rhythmboy-480",
+    "machine_name": "CRB RhythmBoy-480",
+    "release_year": 1978,
+    "url_path": "crb-rhythmboy-480/1",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "korg-kr-mini",
+    "machine_name": "Korg KR-Mini",
+    "release_year": 1979,
+    "url_path": "korg-kr-mini/1",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/1",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/2",
+    "file": "ride.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Ride [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Ride [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Ride [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Ride [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/8bit Degraded [Mono]",
+    "file": "DRUM1 Ride [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Dry",
+    "file": "DRUM1 Ride.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Ride [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Ride [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Glitch & Distort",
+    "file": "DRUM1 Ride [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Slammed",
+    "file": "DRUM1 Ride [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Ride [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/3/Wet",
+    "file": "DRUM1 Ride [Long].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Ride [Bit 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Ride [Bit 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Ride [Bit 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Ride [Bit 4].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/8bit Degraded [Mono]",
+    "file": "LM1 Ride [Bit 5].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Dry",
+    "file": "LM1 Ride.wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Ride [Dist 1].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Ride [Dist 2].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Glitch & Distort",
+    "file": "LM1 Ride [Dist 3].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Slammed",
+    "file": "LM1 Ride [Slam].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Ride [Close].wav"
+  },
+  {
+    "machine_id": "linn-lm-1",
+    "machine_name": "Linn LM-1",
+    "release_year": 1980,
+    "url_path": "linn-lm-1/5/Wet",
+    "file": "LM1 Ride [Long].wav"
+  },
+  {
+    "machine_id": "roland-cr-80",
+    "machine_name": "Roland CR-80",
+    "release_year": 1980,
+    "url_path": "roland-cr-80/1",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Ride01.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Ride02.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Ride03.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/11",
+    "file": "Ride04.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Cymbals",
+    "file": "Ride_808_PL.wav"
+  },
+  {
+    "machine_id": "roland-tr-808",
+    "machine_name": "Roland TR-808",
+    "release_year": 1980,
+    "url_path": "roland-tr-808/14/Cymbals",
+    "file": "Ride_808_PL_2.wav"
+  },
+  {
+    "machine_id": "emu-e-drum",
+    "machine_name": "EMU E-Drum",
+    "release_year": 1981,
+    "url_path": "emu-e-drum/1",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 1 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 1 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 1 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 1 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 1 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 2 [Bit 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 2 [Bit 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 2 [Bit 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 2 [Bit 4].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/8bit Degraded [Mono]",
+    "file": "DMX Ride 2 [Bit 5].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Ride 1.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Dry",
+    "file": "DMX Ride 2.wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Ride 1 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Ride 1 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Ride 1 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Ride 2 [Dist 1].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Ride 2 [Dist 2].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Glitch & Distort",
+    "file": "DMX Ride 2 [Dist 3].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Ride 1 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Slammed",
+    "file": "DMX Ride 2 [Slam].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Ride 1 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Ride 1 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Ride 2 [Close].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/2/Wet",
+    "file": "DMX Ride 2 [Long].wav"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/3",
+    "file": "RIDE2A.WAV"
+  },
+  {
+    "machine_id": "oberheim-dmx",
+    "machine_name": "Oberheim DMX",
+    "release_year": 1981,
+    "url_path": "oberheim-dmx/4",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/1",
+    "file": "RIDE_Roland_CR-1000.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Ride [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Ride [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Ride [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Ride [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/8bit Degraded [Mono]",
+    "file": "CR1000 Ride [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Dry",
+    "file": "CR1000 Ride.wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Ride [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Ride [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Glitch & Distort",
+    "file": "CR1000 Ride [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Slammed",
+    "file": "CR1000 Ride [Slam].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Ride [Close].wav"
+  },
+  {
+    "machine_id": "roland-cr-1000",
+    "machine_name": "Roland CR-1000",
+    "release_year": 1981,
+    "url_path": "roland-cr-1000/2/Wet",
+    "file": "CR1000 Ride [Long].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/1",
+    "file": "Ride.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Ride [Bit 1].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Ride [Bit 2].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Ride [Bit 3].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Ride [Bit 4].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/8bit Degraded [Mono]",
+    "file": "PB300 Ride [Bit 5].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Dry",
+    "file": "PB300 Ride.wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Ride [Dist 1].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Ride [Dist 2].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Glitch & Distort",
+    "file": "PB300 Ride [Dist 3].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Slammed",
+    "file": "PB300 Ride [Slam].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Wet",
+    "file": "PB300 Ride [Close].wav"
+  },
+  {
+    "machine_id": "roland-pb-300-rhythm-plus",
+    "machine_name": "Roland PB-300 [Rhythm Plus]",
+    "release_year": 1981,
+    "url_path": "roland-pb-300-rhythm-plus/2/Wet",
+    "file": "PB300 Ride [Long].wav"
+  },
+  {
+    "machine_id": "yamaha-ps-55",
+    "machine_name": "Yamaha PS-55",
+    "release_year": 1981,
+    "url_path": "yamaha-ps-55/1",
+    "file": "Ride Cymbal.wav"
+  }
+]
